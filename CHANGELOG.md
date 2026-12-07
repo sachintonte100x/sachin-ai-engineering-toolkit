@@ -4,6 +4,7 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 ### Changed
+- README rewritten as a complete guide: purpose, installation, every skill, agent, script and safety rule, workflows, FAQ and troubleshooting.
 - Minimum Python is now 3.10 (3.9 is end-of-life and no longer available on GitHub's Ubuntu runners).
 - CI uses actions/checkout@v5 and actions/setup-python@v6 (Node 24).
 

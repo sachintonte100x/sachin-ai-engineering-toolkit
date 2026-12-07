@@ -1,165 +1,567 @@
 # Sachin AI Engineering Toolkit
 
-**Turn Claude Code into a small senior engineering team.** 21 ready-to-use `st-` skills, 12 specialist agents and safety hooks for research, software engineering, WordPress/PHP, Python, SEO/AEO/GEO, GA4/GTM, QA, security, AI applications, content (English and Hindi) and documentation.
+**Turn Claude Code into a small senior engineering team** for websites, software, SEO, analytics, AI apps, security, testing, content and documentation.
 
-Built by [Sachin Tonte](https://www.sachintonte.in/about) · Ganj Basoda, Madhya Pradesh, India · MIT licensed · Free to use.
+21 expert **skills**, 12 specialist **agents**, a **safety guard** and 3 **helper scripts**, all named with the `st-` prefix, free and open source.
+
+Built by **[Sachin Tonte](https://www.sachintonte.in/about)** · Technology & AI Innovation Enthusiast · Ganj Basoda, Madhya Pradesh, India · MIT licence
 
 [![Validate](https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/actions/workflows/validate.yml/badge.svg)](https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/actions/workflows/validate.yml)
+![Skills](https://img.shields.io/badge/skills-21-blue) ![Agents](https://img.shields.io/badge/agents-12-purple) ![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
 
-## What you get
+## Contents
 
-| Area | Skills | Agent |
-|---|---|---|
-| Orchestration | `st-orchestrator` — routes big requests to the right skills and agents | — |
-| Research | `st-deep-research` | `st-research-analyst` |
-| Software engineering | `st-software-architecture`, `st-php-engineering`, `st-python-engineering`, `st-code-review` | `st-software-architect` |
-| WordPress | `st-wordpress-engineering` | `st-wordpress-engineer` |
-| SEO, AEO & GEO | `st-technical-seo-audit`, `st-aeo-geo`, `st-schema-engineering`, `st-core-web-vitals` | `st-seo-analyst` |
-| AI applications | `st-ai-app-engineering` | `st-ai-engineer` |
-| Marketing technology | `st-ga4-gtm-engineering` | `st-martech-engineer` |
-| QA | `st-qa-automation`, `st-bug-investigation` | `st-qa-engineer` |
-| Security | `st-wordpress-security`, `st-secret-detection` | `st-security-analyst` |
-| Content | `st-blog-writer`, `st-hindi-content-writer` | `st-content-researcher` |
-| Documentation | `st-technical-documentation`, `st-skill-builder` | `st-docs-engineer` |
-| Data & DevOps | (planned skills) | `st-data-analyst`, `st-devops-engineer` |
-
-Plus:
-- **Safety hooks** that block catastrophic shell commands, ask before risky ones (force push, `DROP TABLE`, `wp db reset`, `curl | sh`…) and stop secrets being written into source files.
-- **Helper scripts** (Python standard library, no installs): SEO page audit, structured-data checker, secret scanner.
-- **A roadmap of 131 capabilities** across 15 departments with honest status tracking — see [docs/STATUS.md](docs/STATUS.md).
-
-Every skill follows one standard: role, when to use, inputs, tools, step-by-step workflow, quality standards, safety rules, error handling, output format and verification. No placeholder skills.
-
----
-
-## Requirements and costs (please read)
-
-This repository is free, but it is a set of instructions and scripts. **It does not give you Claude access, API keys or paid tools.** You need:
-
-| You need | Why | Cost |
-|---|---|---|
-| **Claude Code** with your own Claude account (Pro, Max, Team or Enterprise plan) or an Anthropic API key | Runs the skills and agents | Paid by you to Anthropic — see https://claude.com/pricing |
-| **Git** | To install from GitHub | Free |
-| **Python 3.10+** (recommended) | Helper scripts and safety hooks. Without it, skills still work; the hook simply skips its checks | Free |
-| On Windows: **Git for Windows** (Git Bash) | Claude Code uses it to run hook commands | Free |
-| Optional integrations: GitHub, Google Analytics, Search Console, WordPress, Playwright, n8n… | Let skills read real data | Your own accounts and credentials; some services are paid |
-
-Your credentials always stay on your computer. Nothing in this toolkit sends data anywhere by itself.
+1. [What is this?](#1-what-is-this)
+2. [Who is it for and what problems does it solve?](#2-who-is-it-for-and-what-problems-does-it-solve)
+3. [Key ideas in 2 minutes: skills, agents, hooks, scripts](#3-key-ideas-in-2-minutes)
+4. [Requirements and costs](#4-requirements-and-costs)
+5. [Installation (4 ways)](#5-installation)
+6. [Quick start: your first 5 minutes](#6-quick-start)
+7. [How to use it: 3 ways to call a skill](#7-how-to-use-it)
+8. [All 21 skills: purpose, when to use, example, output](#8-all-21-skills)
+9. [All 12 agents: purpose and when to use](#9-all-12-agents)
+10. [Helper scripts](#10-helper-scripts)
+11. [Safety guard and permission rules](#11-safety-guard-and-permission-rules)
+12. [Complete workflows (step by step)](#12-complete-workflows)
+13. [Connecting your real data (MCP integrations)](#13-connecting-your-real-data)
+14. [Which skill should I use? (quick finder)](#14-which-skill-should-i-use)
+15. [Tips for best results](#15-tips-for-best-results)
+16. [FAQ](#16-faq)
+17. [Troubleshooting](#17-troubleshooting)
+18. [Repository structure](#18-repository-structure)
+19. [Roadmap and status](#19-roadmap-and-status)
+20. [Contributing, licence and credits](#20-contributing-licence-and-credits)
 
 ---
 
-## Install
+## 1. What is this?
 
-### Option 1 — the whole toolkit (recommended)
-Inside Claude Code:
+[Claude Code](https://docs.claude.com/en/docs/claude-code) is Anthropic's AI assistant that works inside your computer: it reads your files, writes code, runs commands, browses documentation and builds things with you.
+
+Out of the box, Claude Code is a smart generalist. **This toolkit gives it professional procedures**, the step-by-step methods that senior engineers, SEO specialists, security analysts, testers and writers actually follow, so the results are:
+
+- **Consistent**: every audit, plan or review follows the same proven checklist.
+- **Evidence-based**: findings come with proof (URL, file and line, measured value), not guesses.
+- **Safe**: risky actions (deleting, deploying, publishing) always need your approval.
+- **Complete**: each task ends with a clear deliverable: a report, code with tests, a plan, a document.
+
+Think of it as hiring a team: a researcher, an architect, a WordPress developer, a Python/AI engineer, an SEO analyst, a marketing-technology engineer, a data analyst, a QA engineer, a security analyst, a DevOps engineer, a content writer and a documentation writer. All of them work inside Claude Code, and you lead them in plain English or Hindi.
+
+## 2. Who is it for and what problems does it solve?
+
+| You are... | The toolkit helps you... |
+|---|---|
+| A **web agency or freelancer** | Build and maintain WordPress sites, run SEO and security audits, set up GA4/GTM, and write client handover docs faster and to a consistent standard |
+| A **developer** | Design architecture, write PHP/Python with tests, review code, debug with root-cause analysis |
+| A **business owner** | Understand why your site isn't ranking, track leads properly, check your site is secure |
+| A **marketer** | Get answer-ready content, AI-search (ChatGPT, Gemini, AI Overviews) visibility, a correct measurement plan |
+| A **student or learner** | See how professionals approach each kind of task; every skill is a readable, step-by-step method |
+| A **content creator (English/Hindi)** | Researched, fact-checked articles and Hindi voiceover scripts that sound natural |
+
+Common problems it solves:
+- "My website is not showing on Google." → `st-technical-seo-audit`
+- "How do I appear in ChatGPT answers?" → `st-aeo-geo`
+- "I don't know if my form leads are tracked." → `st-ga4-gtm-engineering`
+- "My site is slow." → `st-core-web-vitals`
+- "Is my WordPress site hacked or secure?" → `st-wordpress-security`
+- "I'm about to make my code public. Are any passwords inside?" → `st-secret-detection`
+- "I need a full website built properly, end to end." → `st-orchestrator`
+
+## 3. Key ideas in 2 minutes
+
+| Building block | What it is | Analogy | In this toolkit |
+|---|---|---|---|
+| **Skill** | A folder with a `SKILL.md` file: an expert procedure Claude loads when your request matches it | An expert's playbook | 21 skills, e.g. `st-technical-seo-audit` |
+| **Agent** (subagent) | A separate Claude worker with its own role, tool limits and context window | A specialist team member | 12 agents, e.g. `st-seo-analyst` |
+| **Hook** | A script Claude Code runs automatically before certain actions | A safety officer | `guard.py` blocks or questions dangerous commands |
+| **Helper script** | A small Python program a skill runs for exact measurements | A measuring instrument | SEO checker, schema checker, secret scanner |
+| **Plugin / marketplace** | The package format Claude Code installs from GitHub | An app store listing | Install everything, or one skill at a time |
+
+**How they work together:** you ask for something → Claude picks the matching **skill** → the skill's procedure may run a **helper script** for evidence or hand parts to an **agent** → the **hook** watches every command for danger → you get the deliverable and approve anything risky.
+
+## 4. Requirements and costs
+
+> **Important:** this repository is free, but it is a set of instructions and scripts. It does **not** include Claude access, API credits, or accounts for other services.
+
+| You need | Required? | Why | Cost |
+|---|---|---|---|
+| **Claude Code** with your own Claude plan (Pro, Max, Team, Enterprise) **or** an Anthropic API key | Yes | Runs the skills and agents | Paid by you to Anthropic: see [claude.com/pricing](https://claude.com/pricing) |
+| **Git** | Yes, for installing from GitHub | Downloads the toolkit | Free |
+| **Python 3.10+** | Recommended | Helper scripts and safety guard. Without it, skills still work and the guard is skipped | Free |
+| **Git for Windows** (Git Bash) | Windows only, recommended | Lets Claude Code run hook commands | Free |
+| Accounts for GitHub, Google Analytics, Search Console, WordPress, hosting… | Optional | Let skills read your real data | Your own accounts; some services are paid |
+
+Your passwords and keys stay on your computer. The toolkit never sends your data anywhere by itself.
+
+## 5. Installation
+
+Choose **one** way.
+
+### Way 1: Whole toolkit (recommended)
+Everything: 21 skills, 12 agents and the safety guard. Inside Claude Code type:
 ```
 /plugin marketplace add sachintonte100x/sachin-ai-engineering-toolkit
 /plugin install st-ai-toolkit@sachin-ai-engineering-toolkit
 ```
-Restart Claude Code if asked. Skills appear as `/st-ai-toolkit:st-technical-seo-audit` etc. and also load automatically when your request matches them.
+Restart Claude Code if it asks. Check with `/plugin`: **st-ai-toolkit** should show as enabled.
 
-### Option 2 — just the skills you want
-Every skill is also published as its own small plugin in the same marketplace:
+### Way 2: Only the skills you want
+Every skill is also published as its own small plugin with the same name:
 ```
 /plugin marketplace add sachintonte100x/sachin-ai-engineering-toolkit
 /plugin install st-technical-seo-audit@sachin-ai-engineering-toolkit
 /plugin install st-hindi-content-writer@sachin-ai-engineering-toolkit
 ```
-Single-skill installs do not include the agents or safety hooks.
+Single-skill installs do **not** include agents or the safety guard.
 
-### Option 3 — copy skill folders yourself
+### Way 3: Copy skill folders by hand
 ```bash
 git clone https://github.com/sachintonte100x/sachin-ai-engineering-toolkit.git
 cd sachin-ai-engineering-toolkit
-./install/install-skill.sh st-technical-seo-audit st-aeo-geo     # macOS / Linux / Git Bash
-.\install\install-skill.ps1 st-technical-seo-audit st-aeo-geo    # Windows PowerShell
-./install/install-skill.sh --all                                 # every skill
 ```
-Skills are copied to `~/.claude/skills/` (or `.claude/skills/` in a project with `--project`).
+Then:
+| System | Command |
+|---|---|
+| Windows PowerShell | `.\install\install-skill.ps1 st-technical-seo-audit st-aeo-geo` · all: `.\install\install-skill.ps1 -All` |
+| macOS / Linux / Git Bash | `./install/install-skill.sh st-technical-seo-audit st-aeo-geo` · all: `./install/install-skill.sh --all` |
+| Only for one project | add `--project` (bash) or `-Project` (PowerShell) to install into that project's `.claude/skills/` |
 
-### Option 4 — claude.ai or the Claude API
-Skill frontmatter uses only portable fields, so each skill can be zipped and uploaded:
+Agents can be copied the same way: put `plugins/st-ai-toolkit/agents/st-*.md` into `~/.claude/agents/`.
+
+### Way 4: claude.ai or the Claude API
 ```bash
-python tools/package_skills.py st-hindi-content-writer   # creates dist/st-hindi-content-writer.zip
+python tools/package_skills.py st-hindi-content-writer     # creates dist/st-hindi-content-writer.zip
+python tools/package_skills.py                              # all skills
 ```
-Upload the zip in claude.ai under Settings → Capabilities → Skills (if your plan and organisation allow custom skills). Scripts that need a shell work only where code execution is available.
+Upload the zip in claude.ai under **Settings → Capabilities → Skills**, if your plan and organisation allow custom skills, or through the Skills API. Skills that run scripts need code execution.
 
-Full details and troubleshooting: [docs/INSTALL.md](docs/INSTALL.md).
-
----
-
-## Use it
-
-Just ask in plain language — matching skills load automatically:
-
-```
-Audit https://www.example.com for technical SEO and tell me what to fix first.
-Create a WordPress plugin for a "Courses" post type with fee and duration fields.
-Set up GA4 + GTM tracking for form submissions and WhatsApp clicks.
-छात्रों के लिए "AI से करियर" पर एक आसान हिंदी लेख लिखो।
-I want to make this repo public. Scan it for secrets first.
-Build a WordPress site for a coaching institute with SEO and tracking, then test it.   ← st-orchestrator plans and delegates
+### Team setup
+Commit this to your project's `.claude/settings.json` so every teammate is offered the toolkit:
+```json
+{
+  "extraKnownMarketplaces": {
+    "sachin-ai-engineering-toolkit": {
+      "source": { "source": "github", "repo": "sachintonte100x/sachin-ai-engineering-toolkit" }
+    }
+  },
+  "enabledPlugins": { "st-ai-toolkit@sachin-ai-engineering-toolkit": true }
+}
 ```
 
-Or call a skill directly: `/st-ai-toolkit:st-aeo-geo` (whole toolkit) or `/st-aeo-geo:st-aeo-geo` (single-skill install).
-
-Run the helper scripts on their own too:
-```bash
-python plugins/st-ai-toolkit/skills/st-technical-seo-audit/scripts/seo_audit.py https://example.com --format md
-python plugins/st-ai-toolkit/skills/st-schema-engineering/scripts/extract_schema.py https://example.com --format md
-python plugins/st-ai-toolkit/skills/st-secret-detection/scripts/scan_secrets.py .
+### Update or remove
 ```
+/plugin marketplace update sachin-ai-engineering-toolkit
+/plugin uninstall st-ai-toolkit@sachin-ai-engineering-toolkit
+```
+More detail: [docs/INSTALL.md](docs/INSTALL.md).
 
-More workflows and examples: [docs/USER-GUIDE.md](docs/USER-GUIDE.md) and [examples/](examples/).
+## 6. Quick start
 
----
+1. Open a terminal in any project folder (or an empty folder) and run `claude`.
+2. Install the toolkit (Way 1 above).
+3. Try these one at a time:
+   ```
+   What st- skills do you have, and what is each one for?
+   Run a technical SEO audit of https://example.com and tell me the top 3 fixes.
+   छात्रों के लिए "AI से करियर" पर 300 शब्दों का आसान हिंदी लेख लिखो।
+   Scan this folder for passwords or API keys before I publish it.
+   ```
+4. Watch how each answer follows a structure: summary → findings with evidence → actions → how to verify.
 
-## Safety model
+## 7. How to use it
 
-Every skill and agent classifies actions:
+You can use a skill in three ways:
 
-| Class | Examples | Rule |
+| Way | How | Best for |
 |---|---|---|
-| A. Read-only | research, analysis, audits | Proceeds |
-| B. Reversible local changes | editing local files, writing tests | Proceeds and reports |
-| C. Sensitive | configuration, databases, integrations, credentials | Asks you first |
-| D. Destructive / production | deleting data, deploying, publishing, changing permissions | Asks you first, every time |
+| **Just ask** (automatic) | Describe what you want in normal words. Claude loads the matching skill by itself | Everyday use |
+| **Call it by name** | Type `/st-ai-toolkit:st-technical-seo-audit` (whole toolkit) or `/st-technical-seo-audit:st-technical-seo-audit` (single-skill install), then your request | When you want a specific method for sure |
+| **Ask for an agent** | "Use the **st-security-analyst** agent to review wp-content/plugins/my-plugin" | Focused jobs; several agents can work in parallel |
 
-The bundled hook enforces the most dangerous cases mechanically. Details: [SECURITY.md](SECURITY.md).
+For big, multi-part jobs, start with the orchestrator: *"Plan and build … use st-orchestrator."*
 
 ---
 
-## Repository layout
+## 8. All 21 skills
+
+Each skill below shows its **purpose**, **when to use it**, an **example prompt** and **what you get**. Every skill also contains quality standards, safety rules, error handling and a verification step. Open any `SKILL.md` to read the full method.
+
+### 🧭 Orchestration
+
+#### `st-orchestrator`: team lead for big jobs
+- **Purpose:** turns a large or multi-discipline request into a phased plan (research → plan → build → test → verify), picks the fewest skills and agents needed, runs them, resolves conflicting advice and delivers one combined result.
+- **Use when:** the job spans several areas, e.g. "build a website with SEO, tracking and tests", "audit everything about my site", "research, plan and build an MVP".
+- **Example:** `Plan and build a 5-page WordPress site for a coaching institute in Bhopal with local SEO, GA4 lead tracking and tests. Work locally; ask before anything goes live.`
+- **You get:** goal and assumptions, phased plan with owners, results per phase with evidence, conflicts resolved, status (implemented/tested/verified), open issues, next step.
+
+### 🔎 Research
+
+#### `st-deep-research`: sourced, verified research
+- **Purpose:** researches any topic across multiple sources, prefers official and primary sources, verifies important claims twice, looks for counter-evidence, and separates facts from assumptions.
+- **Use when:** comparing tools or vendors, checking "what's current", fact-checking a draft, preparing a decision or proposal.
+- **Example:** `Compare the top 5 WhatsApp Business API providers for Indian small businesses: pricing, setup time, limits. Cite sources.`
+- **You get:** bottom line with confidence level, key findings with dated sources, comparison table, conflicts and uncertainties, source list (only pages actually opened).
+
+### 🛠️ Software engineering
+
+#### `st-software-architecture`: from idea to technical plan
+- **Purpose:** converts business requirements into an architecture: options compared, chosen design, diagram, data model, API, security, hosting, milestones, risks and decision records (ADRs).
+- **Use when:** starting a new app, portal, SaaS or API; choosing a tech stack; planning a big refactor; turning business needs into technical requirements.
+- **Example:** `Design the architecture for a "Digital City" platform listing local shops, services and jobs for a small city. 20,000 users in year one, low budget.`
+- **You get:** requirements, 2–3 options in a table, Mermaid diagram, data model, API outline, security and operations plan, milestone plan, risks, ADRs.
+
+#### `st-php-engineering`: modern, secure PHP
+- **Purpose:** writes and refactors PHP with strict types, prepared SQL, output escaping, Composer and PHPUnit; safely upgrades old PHP code.
+- **Use when:** plain PHP apps, APIs, scripts, XAMPP/LAMP projects, upgrading PHP 5/7 code to PHP 8.
+- **Example:** `This old script uses mysql_query. Upgrade it to work on PHP 8 with PDO and add tests.`
+- **You get:** summary, changed files, code, tests run with results (or an honest "not tested"), follow-ups.
+
+#### `st-python-engineering`: reliable Python scripts and services
+- **Purpose:** builds Python CLIs, automations, data processing and backends that work on Windows, Mac and Linux, with tests and safe defaults (dry-run for anything destructive).
+- **Use when:** automating a manual task, processing CSV/Excel/files, API clients, small services.
+- **Example:** `Write a Python script that checks which client websites in sites.csv are down or have SSL expiring within 30 days.`
+- **You get:** code, run commands, pytest tests with results, limitations.
+
+#### `st-code-review`: catch real bugs before they ship
+- **Purpose:** reviews code for correctness, security (OWASP Top 10), data safety, performance, maintainability and tests; every finding has a location, failure scenario and fix.
+- **Use when:** before merging a PR, before handing a project to a client, inheriting someone else's code.
+- **Example:** `Review the plugin in wp-content/plugins/my-plugin before release.`
+- **You get:** verdict, findings table (severity, file:line, issue, failure scenario, fix), questions, review coverage.
+
+### 🌐 WordPress
+
+#### `st-wordpress-engineering`: WordPress done the WordPress way
+- **Purpose:** builds themes, child themes, block themes, plugins, custom post types, blocks, REST endpoints and WooCommerce customisations using WordPress APIs, nonces, capability checks, sanitising and escaping. Also covers a monthly maintenance checklist.
+- **Use when:** any WordPress development, maintenance, migration or troubleshooting.
+- **Example:** `Create a plugin that adds a "Courses" post type with fee, duration and batch timing fields, plus a shortcode to list them.`
+- **You get:** summary, file paths, code, activation and test steps, rollback plan. Live-site changes wait for your approval and a backup.
+
+### 📈 SEO, AEO and GEO
+
+#### `st-technical-seo-audit`: why your site isn't ranking or indexed
+- **Purpose:** audits crawlability, indexability, robots.txt, sitemaps, redirects, canonicals, titles, meta descriptions, headings, images, internal links, mobile and HTTPS, using the bundled `seo_audit.py` script for measured evidence.
+- **Use when:** a page isn't on Google, before or after a launch or migration, on-page review, client SEO audit.
+- **Example:** `Technical SEO audit of https://www.example.com. Priority pages: /, /services/, /contact/. Market: India.`
+- **You get:** executive summary, issues by priority with evidence, verified findings vs hypotheses, fix examples, validation steps.
+
+#### `st-aeo-geo`: visibility in AI answers
+- **Purpose:** improves how your brand is found, quoted and cited by Google AI Overviews/AI Mode, ChatGPT search, Perplexity, Gemini, Copilot and voice assistants. Covers AI crawler rules, answer-ready content, entity clarity and third-party signals, and labels each tactic as documented or unproven.
+- **Use when:** "How do I show up in ChatGPT?", "Do I need llms.txt?", AI-search visibility audits.
+- **Example:** `How visible is my agency in ChatGPT and Google AI Overviews for "website development company in Bhopal"? Compare with two competitors.`
+- **You get:** visibility baseline table, AI-crawler access review, content gaps, entity and schema fixes, off-site opportunities, 30/60/90-day plan.
+
+#### `st-schema-engineering`: structured data that validates
+- **Purpose:** designs, writes and fixes schema.org JSON-LD (Organization, LocalBusiness, Person, Article, Product, Service, Breadcrumb, Event, Course, Video, JobPosting) as one connected graph, using the bundled `extract_schema.py` checker.
+- **Use when:** adding schema, fixing Search Console structured-data errors, supporting AEO/GEO.
+- **Example:** `Add LocalBusiness and Service schema to my agency site without duplicating what Yoast already outputs.`
+- **You get:** current-state table, proposed JSON-LD per template, CMS implementation notes, validation steps.
+
+#### `st-core-web-vitals`: make the site fast
+- **Purpose:** diagnoses and fixes LCP, INP and CLS using real-user (field) and lab data, with WordPress-specific fixes.
+- **Use when:** low PageSpeed score, "Poor" Core Web Vitals in Search Console, slow site complaints.
+- **Example:** `My WordPress site scores 35 on mobile PageSpeed. Find the causes and give fixes I can test on staging.`
+- **You get:** field and lab numbers separately, LCP element / long tasks / layout-shift sources, prioritised fixes per metric, re-measurement plan.
+
+### 🤖 AI applications
+
+#### `st-ai-app-engineering`: LLM apps that are measured, not guessed
+- **Purpose:** designs and builds chatbots, document Q&A (RAG), extraction/classification pipelines and tool-using agents. Builds an evaluation set first, picks the simplest design that passes, then measures accuracy, latency and monthly cost.
+- **Use when:** any app that calls Claude, Gemini, OpenAI or open models; fixing a chatbot that makes things up.
+- **Example:** `Build a chatbot that answers from our 3 service brochures (PDF) in Hindi and English, never invents prices, under ₹5,000/month.`
+- **You get:** architecture, model comparison, prompts and retrieval design, evaluation results by version, cost estimate with assumptions, risks and guardrails.
+
+### 📊 Marketing technology
+
+#### `st-ga4-gtm-engineering`: tracking you can trust
+- **Purpose:** plans, implements, audits and debugs GA4 and Google Tag Manager: measurement plan, dataLayer events, key events (conversions), ecommerce, Consent Mode v2, cross-domain, UTM rules. Keeps personal data out of analytics.
+- **Use when:** new tracking setup, form/WhatsApp/call tracking, "numbers don't match", GTM container audit, consent questions.
+- **Example:** `Set up GA4 and GTM to track contact form success, WhatsApp clicks, phone clicks and brochure downloads.`
+- **You get:** measurement plan, dataLayer code, GTM tag/trigger/variable list, GA4 settings checklist, QA table, open issues.
+
+### ✅ Quality assurance
+
+#### `st-qa-automation`: tests that protect what matters
+- **Purpose:** plans and writes unit, API and end-to-end (Playwright) tests for the journeys that matter most (forms, checkout, booking, login), plus a CI workflow.
+- **Use when:** "write tests", pre-launch QA, regression protection after a bug fix.
+- **Example:** `Write Playwright tests for the contact form and booking flow on https://staging.example.com.`
+- **You get:** test plan, test files, run results, coverage gaps.
+
+#### `st-bug-investigation`: find the real cause
+- **Purpose:** systematic debugging: reproduce → check recent changes → test hypotheses one at a time → explain the root cause → minimal fix → regression test.
+- **Use when:** errors, white screens, failing builds, "it stopped working after the update", pasted stack traces.
+- **Example:** `After updating plugins, my site shows "There has been a critical error". Investigate.`
+- **You get:** reproduction steps, root cause with evidence, fix, regression test, prevention advice.
+
+### 🔐 Security
+
+#### `st-wordpress-security`: audit, harden, recover
+- **Purpose:** defensive security for WordPress and PHP sites you own: component inventory against vulnerability databases, configuration and access review, custom-code checks (SQL injection, XSS, CSRF), malware indicators, hardening and incident response.
+- **Use when:** before launch or handover, suspected hack, hardening wp-config and .htaccess.
+- **Example:** `Security audit of my WordPress site before handover. I own it; use WP-CLI on staging.`
+- **You get:** risk summary, findings with evidence and fixes, component inventory, hardening plan, verification steps.
+
+#### `st-secret-detection`: no leaked passwords or API keys
+- **Purpose:** finds credentials in files, diffs and git history with the bundled `scan_secrets.py` (redacted output), then guides removal **and key rotation**.
+- **Use when:** before making a repo public, before commits, client handovers, "I think I pushed my API key".
+- **Example:** `I'm about to make this repo public. Scan files and git history for secrets.`
+- **You get:** findings by severity, real vs false positives, rotation checklist, prevention changes.
+
+### ✍️ Content
+
+#### `st-blog-writer`: researched, human-sounding articles
+- **Purpose:** English blogs, guides and case studies: search-intent research, outline, draft without filler, fact-check, on-page SEO (title, meta, slug, links, alt text).
+- **Use when:** blog posts, SEO articles, case studies, thought-leadership pieces.
+- **Example:** `Write a 1,500-word post: "How much does a website cost in India in 2027?" for small business owners, with sources.`
+- **You get:** title, meta description, slug, article, link and image suggestions, sources, fact-check notes.
+
+#### `st-hindi-content-writer`: natural Hindi, not machine translation
+- **Purpose:** writes everyday Hindi (Devanagari) and Hinglish content: articles, explainers, website copy, social posts, student-motivation pieces and **video voiceover scripts** with scene timing. Facts are checked against official sources.
+- **Use when:** content for Hindi-speaking audiences, Hindi versions of English pages, YouTube/Reels scripts.
+- **Example:** `छात्रों के लिए "डिजिटल करियर के 7 रास्ते" पर 90 सेकंड की हिंदी वॉइसओवर स्क्रिप्ट लिखो। अंत में "Created by Sachin Tonte" जोड़ें।`
+- **You get:** Hindi title and content (or scene-by-scene script), meta description and slug for web, sources, credit line.
+
+### 📚 Documentation and growth
+
+#### `st-technical-documentation`: docs that are true
+- **Purpose:** READMEs, install/user guides, architecture docs, API docs, runbooks, ADRs, changelogs and **client handover packs**, written from the actual code, with commands tested.
+- **Use when:** documenting a project, handing a website to a client, writing a runbook.
+- **Example:** `Write the README and a client handover document for this website project.`
+- **You get:** the document in Markdown, plus a list of anything that could not be verified.
+
+#### `st-skill-builder`: grow the toolkit
+- **Purpose:** creates new `st-` skills (or improves existing ones) using the toolkit's template, registry, test scenarios and validator, so the toolkit can keep growing without placeholder skills.
+- **Use when:** adding a skill from the roadmap, turning your own repeated process into a skill, fixing a skill that doesn't trigger.
+- **Example:** `Use st-skill-builder to add st-n8n-automation from the roadmap.`
+- **You get:** new skill files, test scenarios, registry and changelog updates, validator results.
+
+---
+
+## 9. All 12 agents
+
+Agents are specialist workers. Each has its own role, a limited set of tools, restrictions on risky actions and a duty to verify its work. Ask for one by name, or let `st-orchestrator` delegate.
+
+| Agent | Purpose | Use it for | Main skills | Not allowed without your approval |
+|---|---|---|---|---|
+| `st-research-analyst` | Find what is true now, with sources | Research, comparisons, fact-checks, market scans | st-deep-research | Logging in, submitting forms (never) |
+| `st-software-architect` | Simple, robust designs and code reviews | Architecture, stack choice, requirements, big reviews | st-software-architecture, st-code-review | Provisioning, deploying, migrations |
+| `st-wordpress-engineer` | PHP and WordPress implementation | Themes, plugins, WooCommerce, WP-CLI, PHP upgrades | st-wordpress-engineering, st-php-engineering | Live-site changes, plugin updates, DB imports |
+| `st-ai-engineer` | Python and AI systems | Scripts, automations, chatbots, RAG, evaluations | st-python-engineering, st-ai-app-engineering | Paid API batch runs, sending personal data to models |
+| `st-seo-analyst` | Search and AI-search visibility | SEO audits, schema, speed, AEO/GEO | st-technical-seo-audit, st-schema-engineering, st-core-web-vitals, st-aeo-geo | Changing robots.txt, redirects, live templates |
+| `st-martech-engineer` | Measurement you can trust | GA4, GTM, dataLayer, consent, UTMs, CRM hand-offs | st-ga4-gtm-engineering | Publishing GTM versions, changing GA4 settings |
+| `st-data-analyst` | Numbers computed with code | CSV/Excel/SQL analysis, KPIs, dashboard design | (method built into the agent) | Database writes |
+| `st-qa-engineer` | Protect critical journeys | Test plans, Playwright tests, regression, debugging | st-qa-automation, st-bug-investigation | Tests that submit real forms or orders on production |
+| `st-security-analyst` | Defensive security | Audits, hardening, secure code review, leaked keys | st-wordpress-security, st-secret-detection, st-code-review | Live changes, key rotation, history rewrites |
+| `st-devops-engineer` | Build, deploy, observe, recover | Hosting plans, Docker, CI/CD, DNS/SSL, backups, monitoring | (method built into the agent) | Deploying, DNS changes, deleting resources |
+| `st-content-researcher` | Accurate, original content | Blogs, website copy, Hindi content, scripts, fact-checks | st-blog-writer, st-hindi-content-writer | Publishing to any CMS or social account |
+| `st-docs-engineer` | Documentation and toolkit upkeep | READMEs, guides, handovers, new st- skills | st-technical-documentation, st-skill-builder | Publishing docs or pushing to remote repos |
+
+**Example of parallel agents:**
+```
+Use st-research-analyst and st-seo-analyst in parallel: research our 3 competitors' services pages and audit our homepage. Then combine the results.
+```
+
+## 10. Helper scripts
+
+Small Python programs (standard library only, nothing to install) that give the skills exact measurements. You can also run them yourself.
+
+| Script | Purpose | Example |
+|---|---|---|
+| `st-technical-seo-audit/scripts/seo_audit.py` | Checks one page: status, redirects, HTTPS, noindex, canonical, title, description, H1, viewport, lang, images without alt, links, Open Graph, JSON-LD, word count, plus robots.txt and sitemaps | `python plugins/st-ai-toolkit/skills/st-technical-seo-audit/scripts/seo_audit.py https://example.com --format md` |
+| `st-schema-engineering/scripts/extract_schema.py` | Extracts JSON-LD (including `@graph`) and checks required and recommended properties for common types | `python plugins/st-ai-toolkit/skills/st-schema-engineering/scripts/extract_schema.py https://example.com --format md` |
+| `st-secret-detection/scripts/scan_secrets.py` | Finds API keys, tokens, private keys and hard-coded passwords; output is redacted | `python plugins/st-ai-toolkit/skills/st-secret-detection/scripts/scan_secrets.py .` |
+
+Useful options: `--html saved-page.html` (offline, for sites that block bots), `--format json`, `--stdin` (e.g. `git diff --cached | python …/scan_secrets.py --stdin`). See real sample outputs in [examples/](examples/).
+
+## 11. Safety guard and permission rules
+
+### Permission classes (followed by every skill and agent)
+| Class | Meaning | Examples | Rule |
+|---|---|---|---|
+| **A** | Read-only | research, analysis, audits | Goes ahead |
+| **B** | Reversible local changes | editing local files, writing tests | Goes ahead and reports what changed |
+| **C** | Sensitive | configuration, databases, integrations, credentials | **Asks you first** |
+| **D** | Destructive or production | deleting data, deploying, publishing, changing access | **Asks you first, every time** |
+
+### The automatic guard (`guard.py`, whole-toolkit install)
+Runs before every command and file write:
+
+| Action | Examples |
+|---|---|
+| 🛑 **Blocked** | `rm -rf /` or home folder, fork bombs, formatting disks, writing API keys/tokens/private keys/DB passwords into code files |
+| ✋ **Asks you** | `git push --force`, `git reset --hard`, `git clean -f`, history rewrites, `DROP`/`TRUNCATE`, `DELETE` without `WHERE`, `wp db reset/drop/import`, `wp search-replace` without `--dry-run`, deleting WP plugins/themes, `curl … \| sh`, `chmod 777`, `terraform destroy`, `kubectl delete`, `docker system prune`, publishing packages, any recursive force delete |
+| ✅ **Allowed** | Normal work: reading, editing, tests, `git status`, `git push`, `php -l`, `npm test`… |
+
+Secrets belong in a `.env` file (gitignored), so the guard allows writing them there. The guard is a safety net, not a sandbox. Keep using Claude Code's own permission prompts. Turn it off for one session with the environment variable `ST_GUARD_DISABLE=1`. Full policy: [SECURITY.md](SECURITY.md).
+
+## 12. Complete workflows
+
+### A. Build a business website (WordPress)
+```
+Build a 5-page WordPress website for <business> in <city>: Home, About, Services, Blog, Contact.
+Needs: fast, mobile-friendly, contact form, WhatsApp button, GA4 tracking, local SEO.
+Hosting: Hostinger shared. Work locally in C:\xampp\htdocs\<site> first.
+```
+Steps the toolkit follows: **st-orchestrator** plans → **st-software-architecture** (structure, plugins, hosting) → **st-wordpress-engineering** (theme/plugin) → **st-ga4-gtm-engineering** (tracking) → **st-technical-seo-audit** + **st-schema-engineering** (SEO) → **st-core-web-vitals** (speed) → **st-qa-automation** (tests) → **st-wordpress-security** (hardening) → **st-technical-documentation** (client handover). Going live waits for your approval.
+
+### B. Full website audit for a client
+```
+Audit https://www.client.com: technical SEO, AI-search visibility, speed, security (passive, I have permission) and tracking. One prioritised report.
+```
+You get one combined report, ranked by business impact, with evidence for every finding. Use [templates/audit-report-template.md](templates/audit-report-template.md) for the layout.
+
+### C. AI chatbot or AI product
+```
+Plan and build an MVP chatbot that answers customer questions from our PDFs in Hindi and English. Budget ₹5,000/month.
+```
+**st-ai-app-engineering** creates test questions first, chooses the simplest working design, measures accuracy and cost, then builds.
+
+### D. Lead tracking setup
+```
+Create a measurement plan and GTM setup for form, WhatsApp and phone-click leads. We get some visitors from Europe.
+```
+
+### E. Safe release of code to GitHub
+```
+I want to make this project public. Scan for secrets, write a README, review the code for security issues.
+```
+Uses **st-secret-detection**, **st-technical-documentation** and **st-code-review**.
+
+### F. Content engine (English + Hindi)
+```
+Research and write a blog post "Website maintenance cost in India", then a 60-second Hindi voiceover version for Reels.
+```
+
+More: [docs/USER-GUIDE.md](docs/USER-GUIDE.md) · ready-to-paste prompts: [examples/prompts.md](examples/prompts.md).
+
+## 13. Connecting your real data
+
+Skills work without integrations, but are stronger with your real data through MCP servers (connectors for Claude Code). Connect **read-only** first.
+
+| Service | Option (checked December 2026) | Official? |
+|---|---|---|
+| GitHub | github/github-mcp-server | Yes |
+| Google Analytics 4 | googleanalytics/google-analytics-mcp (read-only) | Yes |
+| WordPress | WordPress MCP Adapter plugin | Yes |
+| Browser testing | microsoft/playwright-mcp | Yes |
+| n8n | built-in MCP nodes | Yes |
+| Jira/Confluence | Atlassian remote MCP server | Yes |
+| Google Search Console | community servers only, or CSV export | No |
+| Google Tag Manager | no official server; export container JSON | — |
+
+Setup commands, security checklist and test steps: [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md).
+
+## 14. Which skill should I use?
+
+| I want to… | Use |
+|---|---|
+| Do a big job with many parts | `st-orchestrator` |
+| Research or compare something | `st-deep-research` |
+| Plan an app/portal/SaaS | `st-software-architecture` |
+| Write or fix PHP | `st-php-engineering` |
+| Write or fix Python | `st-python-engineering` |
+| Review code | `st-code-review` |
+| Build or maintain WordPress | `st-wordpress-engineering` |
+| Fix Google ranking/indexing | `st-technical-seo-audit` |
+| Appear in ChatGPT/AI answers | `st-aeo-geo` |
+| Add or fix schema markup | `st-schema-engineering` |
+| Make the site faster | `st-core-web-vitals` |
+| Build a chatbot or AI feature | `st-ai-app-engineering` |
+| Set up or fix GA4/GTM | `st-ga4-gtm-engineering` |
+| Write automated tests | `st-qa-automation` |
+| Find out why something broke | `st-bug-investigation` |
+| Secure or clean a WordPress site | `st-wordpress-security` |
+| Check for leaked passwords/keys | `st-secret-detection` |
+| Write a README/guide/handover | `st-technical-documentation` |
+| Write an English blog post | `st-blog-writer` |
+| Write Hindi content or scripts | `st-hindi-content-writer` |
+| Add a new skill to the toolkit | `st-skill-builder` |
+
+## 15. Tips for best results
+
+1. **Say the outcome and constraints**: budget, deadline, hosting, audience, language.
+2. **Give the real inputs**: URLs, file paths, error messages, exports. Skills prefer evidence to guesses.
+3. **Name the environment**: "work on staging", "local only", "this is production".
+4. **Ask for the format** you need: "one-page summary for my client", "table", "in Hindi".
+5. **Approve risky steps consciously**: read what Claude asks before saying yes.
+6. **Let it verify**: allow it to run tests and scripts; ask "what did you verify?".
+7. **Record what worked** in `tests/skill-tests/` so the toolkit keeps improving.
+
+## 16. FAQ
+
+**Is it free?** Yes, the toolkit is MIT-licensed. You pay only for your own Claude plan or API usage and any paid services you connect.
+
+**Does it work without coding knowledge?** Yes. You talk in plain language. Some tasks (running a local site, installing Python) need basic computer skills, and the skills explain the steps.
+
+**Does it work in Hindi?** Yes. You can ask in Hindi, and `st-hindi-content-writer` produces natural Hindi content.
+
+**Will it change my live website by itself?** No. Live-site, deployment, publishing and deletion actions are class D: Claude must ask you every time, and the guard blocks or questions the most dangerous commands.
+
+**Does it send my data anywhere?** The toolkit itself doesn't. Claude processes your requests under Anthropic's terms, and any MCP service you connect handles data under its own terms.
+
+**Can I use only one skill?** Yes. Use Way 2 or Way 3 of the installation.
+
+**Can I use it on claude.ai instead of Claude Code?** Yes, for skills: package them (Way 4) and upload where your plan allows. Agents and hooks are Claude Code features.
+
+**Are all 131 roadmap capabilities ready?** No. 21 skills are implemented and cover 31 capabilities fully and 23 partly. The rest are on the roadmap, honestly marked as planned. See [docs/STATUS.md](docs/STATUS.md).
+
+**Can I change the skills for my company?** Yes. Fork the repo and edit the `SKILL.md` files, or use `st-skill-builder`. Keep client-confidential details out of public forks.
+
+## 17. Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| A skill doesn't load automatically | Call it by name (`/st-ai-toolkit:<skill>`), use words from its description, check `/plugin` → Errors |
+| `/plugin` can't find the marketplace | Check spelling: `sachintonte100x/sachin-ai-engineering-toolkit`; check your internet connection; update Claude Code |
+| "Python 3 not found; safety hook skipped" | Install Python 3.10+ and tick "Add python.exe to PATH" on Windows, then restart Claude Code |
+| Hook errors on Windows | Install Git for Windows, restart Claude Code |
+| SEO script gets 403/429 | The site blocks bots. Save the page (Ctrl+S) and run with `--html page.html` |
+| The guard blocks something you really need | Read its message. For secrets, use a `.env` file. For a confirmed false positive, add `st-secret-scan: ignore` on that line. Or run that session with `ST_GUARD_DISABLE=1` |
+| PowerShell won't run the install script | Run `Set-ExecutionPolicy -Scope Process Bypass` in that window first |
+
+## 18. Repository structure
 
 ```
-.claude-plugin/marketplace.json   Marketplace: whole toolkit + every single skill (generated)
-plugins/st-ai-toolkit/            The plugin
-  skills/st-*/SKILL.md            21 skills (+ references/ and scripts/)
-  agents/st-*.md                  12 specialist agents
-  hooks/hooks.json                Safety hook configuration
-  scripts/guard.py                Safety hook logic
-registry/                         Departments and the 131-capability roadmap (source of truth)
-docs/                             Install, user guide, architecture, integrations, roadmap, status
-templates/                        Skill, agent, project CLAUDE.md, audit report and optional hooks templates
-examples/                         Example prompts and sample outputs
-tests/                            Unit tests + per-skill test scenarios
-tools/                            validate.py, build.py, package_skills.py
-install/                          Copy-install scripts for bash and PowerShell
+sachin-ai-engineering-toolkit/
+├── README.md                     ← this guide
+├── .claude-plugin/marketplace.json   install catalogue: whole toolkit + every single skill (generated)
+├── plugins/st-ai-toolkit/        the plugin
+│   ├── skills/st-*/              21 skills: SKILL.md + references/ + scripts/
+│   ├── agents/st-*.md            12 agents
+│   ├── hooks/hooks.json          safety guard configuration
+│   └── scripts/guard.py          safety guard logic
+├── registry/                     15 departments + 131-capability roadmap (CSV)
+├── docs/                         INSTALL, USER-GUIDE, ARCHITECTURE, INTEGRATIONS, ROADMAP, STATUS
+├── templates/                    skill, agent, project CLAUDE.md, audit report, optional lint hooks
+├── examples/                     ready prompts + real sample outputs
+├── tests/                        unit tests + per-skill test scenarios
+├── tools/                        validate.py, build.py, package_skills.py
+├── install/                      copy-install scripts (PowerShell and bash)
+├── SECURITY.md · CONTRIBUTING.md · CHANGELOG.md · LICENSE · CLAUDE.md
 ```
 
-## Status
+## 19. Roadmap and status
 
-Version 0.1.0. Skills are **implemented and validated**; helper scripts and hooks are **unit tested**. Skills move to **tested** and **verified** only after their scenarios pass and they are used on real projects — see [docs/STATUS.md](docs/STATUS.md) and [docs/ROADMAP.md](docs/ROADMAP.md).
+- **Now (v0.1):** 21 skills implemented and validated; scripts and guard unit-tested; CI on Windows and Linux.
+- **Next:** run every skill's test scenarios and record results (→ "tested"), then use the skills on real projects (→ "verified").
+- **Coming skills:** JavaScript, databases, accessibility, internal linking, keyword research, n8n automation, release validation, dependency audit, SQL analytics, Looker Studio, Docker, CI/CD, MVP builder.
 
-## Contributing
+Status meanings: planned → in-development → implemented → tested → verified. Nothing is marked tested or verified without evidence. Live dashboard: [docs/STATUS.md](docs/STATUS.md) · plan: [docs/ROADMAP.md](docs/ROADMAP.md).
 
-Ideas, bug reports and new `st-` skills are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), then run:
+## 20. Contributing, licence and credits
+
+**Contribute:** bug reports, test results, Hindi improvements and new `st-` skills are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), then before a pull request run:
 ```bash
-python tools/validate.py && python tools/build.py --check && python -m unittest discover -s tests
+python tools/build.py && python tools/validate.py && python -m unittest discover -s tests
 ```
 
-## License
+**Security issues:** please report privately; see [SECURITY.md](SECURITY.md).
 
-[MIT](LICENSE) © 2026 Sachin Tonte. Claude and Claude Code are products of Anthropic; this is an independent community project and is not affiliated with or endorsed by Anthropic. Third-party names (Google, WordPress, etc.) belong to their owners.
+**Licence:** [MIT](LICENSE) © 2026 Sachin Tonte. Free to use, modify and share, including commercially, with the copyright notice kept.
+
+**Disclaimer:** independent community project, not affiliated with or endorsed by Anthropic. Claude and Claude Code are Anthropic products. Google, WordPress, GitHub and other names belong to their owners. Always review AI-generated work before using it in production.
+
+---
+
+**Created by [Sachin Tonte](https://www.sachintonte.in/about)**: building technology and AI capability from Ganj Basoda, Madhya Pradesh, for India and the world. If this toolkit helps you, ⭐ star the repo and share it.
