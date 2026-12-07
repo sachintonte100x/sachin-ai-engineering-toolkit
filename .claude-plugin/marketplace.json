@@ -1,0 +1,371 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "sachin-ai-engineering-toolkit",
+  "description": "Sachin Tonte's AI Engineering Toolkit: install the whole st- toolkit (skills, agents, safety hooks) or any single st- skill.",
+  "version": "0.1.0",
+  "owner": {
+    "name": "Sachin Tonte",
+    "url": "https://www.sachintonte.in/about"
+  },
+  "plugins": [
+    {
+      "name": "st-ai-toolkit",
+      "displayName": "Sachin AI Engineering Toolkit",
+      "source": "./plugins/st-ai-toolkit",
+      "description": "The complete toolkit: 21 st- skills, 12 specialist agents and safety hooks.",
+      "category": "development",
+      "tags": [
+        "skills",
+        "agents",
+        "seo",
+        "aeo",
+        "geo",
+        "wordpress",
+        "php",
+        "python",
+        "ga4",
+        "gtm",
+        "qa",
+        "security",
+        "research",
+        "hindi"
+      ]
+    },
+    {
+      "name": "st-aeo-geo",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-aeo-geo"
+      ],
+      "description": "Single skill: Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) - improve how a brand and its pages are found, quoted and cited in Google AI Overviews/AI Mode, ChatGPT search, Perplexity, Gemini, Copilot and voice assistants.",
+      "category": "seo",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-aeo-geo"
+    },
+    {
+      "name": "st-ai-app-engineering",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-ai-app-engineering"
+      ],
+      "description": "Single skill: Design and build LLM-powered applications - chatbots, assistants, RAG over documents, structured extraction, tool-using agents - covering model choice, prompts, retrieval, evaluation, cost, latency, privacy and safety.",
+      "category": "ai",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-ai-app-engineering"
+    },
+    {
+      "name": "st-blog-writer",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-blog-writer"
+      ],
+      "description": "Single skill: Research-first, human-sounding blog and article writing in English - topic research, search intent, outline, draft, fact-check and on-page SEO - for agency, technical and business audiences.",
+      "category": "content",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-blog-writer"
+    },
+    {
+      "name": "st-bug-investigation",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-bug-investigation"
+      ],
+      "description": "Single skill: Systematic root-cause analysis for bugs, errors, crashes and unexpected behaviour - reproduce, isolate, form and test hypotheses, fix, and add a regression test.",
+      "category": "qa",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-bug-investigation"
+    },
+    {
+      "name": "st-code-review",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-code-review"
+      ],
+      "description": "Single skill: Structured code review for correctness, security (OWASP Top 10), performance, maintainability and tests, with findings ranked by severity and concrete fixes.",
+      "category": "engineering",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-code-review"
+    },
+    {
+      "name": "st-core-web-vitals",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-core-web-vitals"
+      ],
+      "description": "Single skill: Diagnose and fix page speed and Core Web Vitals (LCP, INP, CLS) using field data (CrUX/PageSpeed Insights/Search Console) and lab data (Lighthouse), with WordPress-specific fixes.",
+      "category": "seo",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-core-web-vitals"
+    },
+    {
+      "name": "st-deep-research",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-deep-research"
+      ],
+      "description": "Single skill: Evidence-based research across multiple sources with fact verification and citations.",
+      "category": "research",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-deep-research"
+    },
+    {
+      "name": "st-ga4-gtm-engineering",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-ga4-gtm-engineering"
+      ],
+      "description": "Single skill: Plan, implement, audit and debug Google Analytics 4 and Google Tag Manager tracking - measurement plans, dataLayer events, conversions/key events, ecommerce, Consent Mode v2, cross-domain, UTM hygiene and reporting.",
+      "category": "martech",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-ga4-gtm-engineering"
+    },
+    {
+      "name": "st-hindi-content-writer",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-hindi-content-writer"
+      ],
+      "description": "Single skill: Write natural, easy Hindi (Devanagari) and Hinglish content - educational articles, explainers, social posts, video voiceover scripts, website copy and student motivation pieces - researched and fact-checked, not machine-translated.",
+      "category": "content",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-hindi-content-writer"
+    },
+    {
+      "name": "st-orchestrator",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-orchestrator"
+      ],
+      "description": "Single skill: Central router for the Sachin AI Engineering Toolkit.",
+      "category": "automation",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-orchestrator"
+    },
+    {
+      "name": "st-php-engineering",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-php-engineering"
+      ],
+      "description": "Single skill: Write, refactor and optimise modern PHP (PSR-12, Composer, strict types, PDO prepared statements, PHPUnit).",
+      "category": "engineering",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-php-engineering"
+    },
+    {
+      "name": "st-python-engineering",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-python-engineering"
+      ],
+      "description": "Single skill: Build reliable Python scripts, CLIs, automations, data processing and backend services with typing, virtual environments, pytest and clear packaging.",
+      "category": "engineering",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-python-engineering"
+    },
+    {
+      "name": "st-qa-automation",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-qa-automation"
+      ],
+      "description": "Single skill: Plan and build automated tests - unit, integration, API and end-to-end browser tests (Playwright) - for web apps and WordPress sites, covering critical user journeys, regression and pre-release checks.",
+      "category": "qa",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-qa-automation"
+    },
+    {
+      "name": "st-schema-engineering",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-schema-engineering"
+      ],
+      "description": "Single skill: Design, write, audit and fix schema.org structured data (JSON-LD) - Organization, LocalBusiness, Person, Article, Product, Service, BreadcrumbList, Event, Course, VideoObject, JobPosting - aligned with Google's rich result rules.",
+      "category": "seo",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-schema-engineering"
+    },
+    {
+      "name": "st-secret-detection",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-secret-detection"
+      ],
+      "description": "Single skill: Find exposed credentials - API keys, tokens, private keys, database passwords, wp-config secrets - in code, config, git history and diffs, then guide safe removal and key rotation.",
+      "category": "security",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-secret-detection"
+    },
+    {
+      "name": "st-skill-builder",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-skill-builder"
+      ],
+      "description": "Single skill: Create a new st- skill (or improve an existing one) for the Sachin AI Engineering Toolkit using the standard template, registry entry, test scenarios and validator.",
+      "category": "docs",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-skill-builder"
+    },
+    {
+      "name": "st-software-architecture",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-software-architecture"
+      ],
+      "description": "Single skill: Turn business requirements into a practical software architecture: components, data model, APIs, hosting, security and an implementation plan, with decisions recorded as ADRs.",
+      "category": "engineering",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-software-architecture"
+    },
+    {
+      "name": "st-technical-documentation",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-technical-documentation"
+      ],
+      "description": "Single skill: Write clear technical documentation - READMEs, installation and user guides, architecture docs, API references, runbooks, ADRs, changelogs and client handover documents - verified against the actual code.",
+      "category": "docs",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-technical-documentation"
+    },
+    {
+      "name": "st-technical-seo-audit",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-technical-seo-audit"
+      ],
+      "description": "Single skill: Technical and on-page SEO audit of a website or page - crawlability, indexability, robots.txt, XML sitemaps, canonicals, titles, meta descriptions, headings, images, internal links, mobile and HTTPS - with evidence and prioritised fixes.",
+      "category": "seo",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-technical-seo-audit"
+    },
+    {
+      "name": "st-wordpress-engineering",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-wordpress-engineering"
+      ],
+      "description": "Single skill: Build and maintain WordPress themes, child themes, block themes, custom plugins, Gutenberg blocks, custom post types, REST endpoints, WooCommerce customisations and multisite setups following WordPress coding and security standards.",
+      "category": "web",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-wordpress-engineering"
+    },
+    {
+      "name": "st-wordpress-security",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-wordpress-security"
+      ],
+      "description": "Single skill: Security audit and hardening for WordPress sites and custom PHP - plugin/theme vulnerabilities, outdated components, user and access review, wp-config hardening, file permissions, code review for SQLi/XSS/CSRF, malware indicators and incident response steps.",
+      "category": "security",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-wordpress-security"
+    }
+  ]
+}

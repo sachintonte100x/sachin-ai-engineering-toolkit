@@ -1,0 +1,14 @@
+{
+  "name": "st-ai-toolkit",
+  "displayName": "Sachin AI Engineering Toolkit",
+  "version": "0.1.0",
+  "description": "Reusable st- skills, specialist agents and safety hooks for research, engineering, WordPress/PHP, SEO/AEO/GEO, GA4/GTM, QA, security, AI apps, content and documentation.",
+  "author": {
+    "name": "Sachin Tonte",
+    "url": "https://www.sachintonte.in/about"
+  },
+  "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit",
+  "repository": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit",
+  "license": "MIT",
+  "keywords": ["skills", "agents", "seo", "aeo", "geo", "wordpress", "php", "python", "ga4", "gtm", "qa", "security", "research", "hindi"]
+}

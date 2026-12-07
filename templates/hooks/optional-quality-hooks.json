@@ -1,0 +1,17 @@
+{
+  "_comment": "Optional project hooks. Copy the 'hooks' object into your project's .claude/settings.json only if the tools are installed. They lint files right after Claude edits them; failures are shown to Claude so it can fix them.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"$CLAUDE_PROJECT_DIR/.claude/hooks/lint_changed_file.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

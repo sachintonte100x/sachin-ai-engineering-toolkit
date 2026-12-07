@@ -1,0 +1,16 @@
+key,number,name,lead_agent,priority
+research,1,Research & Intelligence,st-research-analyst,very-high
+engineering,2,Software Engineering,st-software-architect,very-high
+web,3,Website Development,st-wordpress-engineer,very-high
+seo,4,"SEO, AEO & GEO Intelligence",st-seo-analyst,strategic
+ai,5,AI & Machine Learning,st-ai-engineer,high
+martech,6,Marketing Technology,st-martech-engineer,high
+data,7,Data Analytics & Business Intelligence,st-data-analyst,medium
+automation,8,Automation & AI Agents,st-ai-engineer,medium
+qa,9,Quality Assurance & Testing,st-qa-engineer,high
+security,10,Cybersecurity & DevSecOps,st-security-analyst,high
+content,11,Content & Publishing,st-content-researcher,medium
+cloud,12,Cloud & Infrastructure,st-devops-engineer,medium
+innovation,13,Product & Innovation,st-software-architect,medium
+business,14,Business & Digital Transformation,st-research-analyst,low
+docs,15,Documentation & Learning,st-docs-engineer,high

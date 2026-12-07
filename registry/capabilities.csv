@@ -1,0 +1,132 @@
+id,department,title,purpose,skill,status
+RES-01,research,Deep Research,Research complex topics across sources,st-deep-research,implemented
+RES-02,research,Competitor Intelligence,Study competitor products and strategies,st-competitor-intelligence,planned
+RES-03,research,Technology Research,Evaluate new technologies and frameworks,st-deep-research,in-development
+RES-04,research,Market Research,Identify opportunities and market trends,st-market-research,planned
+RES-05,research,Fact Verification,Verify claims using reliable sources,st-deep-research,implemented
+RES-06,research,Research Report,Create evidence-based reports,st-deep-research,implemented
+RES-07,research,Innovation Research,Find new product and technology ideas,st-innovation-research,planned
+RES-08,research,Research Citation,Maintain source links and references,st-deep-research,implemented
+DEV-01,engineering,PHP Expert,Build and optimize PHP applications,st-php-engineering,implemented
+DEV-02,engineering,Python Expert,Build Python applications and scripts,st-python-engineering,implemented
+DEV-03,engineering,JavaScript Expert,Build frontend and backend JS,st-javascript-engineering,planned
+DEV-04,engineering,API Engineering,REST API development and integration,st-software-architecture,in-development
+DEV-05,engineering,Database Engineering,"MySQL, PostgreSQL and query optimization",st-database-engineering,planned
+DEV-06,engineering,Architecture Design,Design scalable application architecture,st-software-architecture,implemented
+DEV-07,engineering,Code Review,Review code quality and maintainability,st-code-review,implemented
+DEV-08,engineering,Legacy Modernization,Modernize old applications,st-legacy-modernization,planned
+DEV-09,engineering,Performance Engineering,Profile and optimize applications,st-performance-engineering,planned
+WEB-01,web,WordPress Development,"Themes, plugins and custom development",st-wordpress-engineering,implemented
+WEB-02,web,WordPress Multisite,Manage multi-site architecture,st-wordpress-engineering,in-development
+WEB-03,web,Drupal Development,Custom Drupal development,st-drupal-engineering,planned
+WEB-04,web,Laravel Development,Laravel applications,st-laravel-engineering,planned
+WEB-05,web,React Development,Modern frontend applications,st-react-engineering,planned
+WEB-06,web,Next.js Development,Full-stack React applications,st-nextjs-engineering,planned
+WEB-07,web,Responsive UI,Mobile-first interfaces,st-responsive-ui,planned
+WEB-08,web,Accessibility Audit,WCAG-oriented accessibility checks,st-accessibility-audit,planned
+WEB-09,web,CMS Migration,"Sitecore, Optimizely, WordPress migrations",st-cms-migration,planned
+WEB-10,web,Website Architecture,"Site structure, navigation and content architecture",st-website-architecture,planned
+SEO-01,seo,Technical SEO Audit,"Crawlability, indexability and technical errors",st-technical-seo-audit,implemented
+SEO-02,seo,On-Page SEO,"Titles, descriptions and page optimization",st-technical-seo-audit,implemented
+SEO-03,seo,AEO Optimization,Answer-engine discoverability,st-aeo-geo,implemented
+SEO-04,seo,GEO Optimization,Generative-engine discoverability,st-aeo-geo,implemented
+SEO-05,seo,Schema Engineering,Structured data and validation,st-schema-engineering,implemented
+SEO-06,seo,Internal Linking,Contextual internal link opportunities,st-internal-linking,planned
+SEO-07,seo,Keyword Intelligence,Search intent and keyword research,st-keyword-intelligence,planned
+SEO-08,seo,Competitor SEO,Competitor keyword and content gaps,st-competitor-seo,planned
+SEO-09,seo,Core Web Vitals,"LCP, INP and CLS diagnostics",st-core-web-vitals,implemented
+SEO-10,seo,SEO Content Audit,"Thin, outdated and duplicate content",st-seo-content-audit,planned
+SEO-11,seo,Backlink Analysis,Link profile quality and opportunities,st-backlink-analysis,planned
+SEO-12,seo,SEO Monitoring,Track ranking and indexation changes,st-seo-monitoring,planned
+AI-01,ai,LLM Application Engineer,Build LLM-powered applications,st-ai-app-engineering,implemented
+AI-02,ai,AI Chatbot Builder,Create intelligent chatbots,st-ai-app-engineering,in-development
+AI-03,ai,RAG Engineering,Build retrieval-augmented systems,st-ai-app-engineering,in-development
+AI-04,ai,Prompt Engineering,Design and evaluate prompts,st-ai-app-engineering,in-development
+AI-05,ai,Agent Architecture,Build task-oriented AI agents,st-agent-architecture,planned
+AI-06,ai,Multi-Agent Systems,Coordinate specialist agents,st-orchestrator,in-development
+AI-07,ai,AI Evaluation,Test accuracy and reliability,st-ai-app-engineering,in-development
+AI-08,ai,AI Cost Optimization,Reduce token and inference costs,st-ai-app-engineering,in-development
+AI-09,ai,AI Integration,"Integrate Claude, Gemini and OpenAI",st-ai-integration,planned
+AI-10,ai,AI Research Assistant,Build domain-specific research tools,st-ai-research-assistant,planned
+MKT-01,martech,GA4 Intelligence,Analyze website analytics,st-ga4-gtm-engineering,implemented
+MKT-02,martech,GTM Engineering,Build and audit tracking implementations,st-ga4-gtm-engineering,implemented
+MKT-03,martech,DataLayer Engineering,Design event and dataLayer architecture,st-ga4-gtm-engineering,implemented
+MKT-04,martech,Consent Management,OneTrust and GDPR implementation,st-ga4-gtm-engineering,in-development
+MKT-05,martech,Eloqua Integration,Marketing automation integration,st-eloqua-integration,planned
+MKT-06,martech,Salesforce Integration,CRM and marketing data integration,st-salesforce-integration,planned
+MKT-07,martech,Funnel Analytics,Traffic to MQL to SQL to pipeline,st-funnel-analytics,planned
+MKT-08,martech,Conversion Optimization,CRO and conversion analysis,st-conversion-optimization,planned
+MKT-09,martech,Attribution Intelligence,Marketing attribution,st-attribution-intelligence,planned
+MKT-10,martech,Marketing Automation,Automated campaign workflows,st-marketing-automation,planned
+BI-01,data,SQL Analytics,Advanced data analysis,st-sql-analytics,planned
+BI-02,data,Power BI Engineering,Dashboards and semantic models,st-power-bi,planned
+BI-03,data,Looker Studio,Marketing and business dashboards,st-looker-studio,planned
+BI-04,data,Data Engineering,Data pipelines and transformation,st-data-engineering,planned
+BI-05,data,Data Quality,Detect inconsistencies and anomalies,st-data-quality,planned
+BI-06,data,Business Intelligence,Cross-system business intelligence,st-business-intelligence,planned
+BI-07,data,Predictive Analytics,Forecasting and trend analysis,st-predictive-analytics,planned
+BI-08,data,Executive Reporting,Leadership reports and insights,st-executive-reporting,planned
+AUT-01,automation,n8n Automation,Design n8n workflows,st-n8n-automation,planned
+AUT-02,automation,API Automation,Connect external services,st-api-automation,planned
+AUT-03,automation,Browser Automation,Automate approved browser tasks,st-browser-automation,planned
+AUT-04,automation,File Automation,Process files and documents,st-file-automation,planned
+AUT-05,automation,Email Automation,Create and process email workflows,st-email-automation,planned
+AUT-06,automation,Scheduled Automation,Run recurring tasks,st-scheduled-automation,planned
+AUT-07,automation,Agent Orchestration,Coordinate multiple agents,st-orchestrator,implemented
+AUT-08,automation,Workflow Monitoring,Detect failures and retry safely,st-workflow-monitoring,planned
+QA-01,qa,Functional Testing,Verify application functionality,st-qa-automation,in-development
+QA-02,qa,Automation Testing,Build automated test suites,st-qa-automation,implemented
+QA-03,qa,API Testing,Validate API behavior,st-qa-automation,in-development
+QA-04,qa,UI Testing,Test frontend behavior,st-qa-automation,in-development
+QA-05,qa,Regression Testing,Detect existing functionality breaking,st-qa-automation,in-development
+QA-06,qa,Performance Testing,Load and response-time testing,st-performance-testing,planned
+QA-07,qa,Cross-Browser Testing,Browser compatibility,st-cross-browser-testing,planned
+QA-08,qa,Accessibility Testing,Keyboard and screen-reader checks,st-accessibility-audit,planned
+QA-09,qa,Bug Investigation,Root-cause analysis,st-bug-investigation,implemented
+QA-10,qa,Release Validation,Pre-production release checks,st-release-validation,planned
+SEC-01,security,Website Security Audit,Identify website vulnerabilities,st-wordpress-security,in-development
+SEC-02,security,PHP Security,Review PHP security issues,st-wordpress-security,implemented
+SEC-03,security,WordPress Security,WordPress security hardening,st-wordpress-security,implemented
+SEC-04,security,API Security,Authentication and authorization reviews,st-api-security,planned
+SEC-05,security,Dependency Audit,Detect vulnerable dependencies,st-dependency-audit,planned
+SEC-06,security,OWASP Review,Review common application risks,st-code-review,in-development
+SEC-07,security,Server Hardening,Secure Linux and web servers,st-server-hardening,planned
+SEC-08,security,Secret Detection,Detect exposed credentials,st-secret-detection,implemented
+SEC-09,security,Security Monitoring,Review logs and suspicious patterns,st-security-monitoring,planned
+SEC-10,security,Backup & Recovery,Test recovery procedures,st-backup-recovery,planned
+CNT-01,content,Deep Blog Research,Research before writing,st-blog-writer,implemented
+CNT-02,content,Human-Style Blog Writer,"Natural, clear and original articles",st-blog-writer,implemented
+CNT-03,content,Technical Blog Writer,Explain complex technical subjects,st-blog-writer,in-development
+CNT-04,content,Hindi Content Writer,Natural Hindi educational content,st-hindi-content-writer,implemented
+CNT-05,content,Content SEO,Optimize content for search intent,st-blog-writer,in-development
+CNT-06,content,Content Fact Checker,Verify technical and factual claims,st-deep-research,in-development
+CNT-07,content,Content Repurposing,Convert blogs into social posts,st-content-repurposing,planned
+CNT-08,content,Editorial Calendar,Plan publishing schedules,st-editorial-calendar,planned
+CLD-01,cloud,AWS Architecture,AWS infrastructure,st-aws-architecture,planned
+CLD-02,cloud,Azure Architecture,Azure infrastructure,st-azure-architecture,planned
+CLD-03,cloud,GCP Architecture,Google Cloud infrastructure,st-gcp-architecture,planned
+CLD-04,cloud,Linux Administration,Server administration,st-linux-administration,planned
+CLD-05,cloud,Docker Engineering,Containerization,st-docker-engineering,planned
+CLD-06,cloud,CI/CD Engineering,Deployment pipelines,st-cicd-engineering,planned
+CLD-07,cloud,DNS & Networking,"DNS, SSL and networking",st-dns-networking,planned
+CLD-08,cloud,Server Monitoring,"Logs, uptime and resource monitoring",st-server-monitoring,planned
+INN-01,innovation,Product Idea Generator,Generate practical product ideas,st-product-ideas,planned
+INN-02,innovation,MVP Builder,Turn ideas into working MVPs,st-mvp-builder,planned
+INN-03,innovation,SaaS Architecture,Design SaaS products,st-software-architecture,in-development
+INN-04,innovation,Product Research,Validate product demand,st-product-research,planned
+INN-05,innovation,Prototype Builder,Rapidly build prototypes,st-prototype-builder,planned
+INN-06,innovation,Patent Landscape Research,Investigate existing inventions,st-patent-research,planned
+INN-07,innovation,Innovation Documentation,Document concepts and experiments,st-technical-documentation,in-development
+BUS-01,business,Digital Transformation,Identify business transformation opportunities,st-digital-transformation,planned
+BUS-02,business,Process Optimization,Improve operational processes,st-process-optimization,planned
+BUS-03,business,SaaS Cost Intelligence,Identify unnecessary subscriptions,st-saas-cost-intelligence,planned
+BUS-04,business,Enterprise Integration,Connect business systems,st-enterprise-integration,planned
+BUS-05,business,Business Requirements,Convert business needs into technical requirements,st-software-architecture,in-development
+BUS-06,business,ROI Analysis,Measure implementation value,st-roi-analysis,planned
+DOC-01,docs,Technical Documentation,Create architecture and technical docs,st-technical-documentation,implemented
+DOC-02,docs,API Documentation,Generate API references,st-technical-documentation,in-development
+DOC-03,docs,Project Documentation,Document implementation decisions,st-technical-documentation,implemented
+DOC-04,docs,Learning Assistant,Explain complex topics,st-learning-assistant,planned
+DOC-05,docs,Training Material,Create courses and tutorials,st-training-material,planned
+DOC-06,docs,Knowledge Base,Organize reusable knowledge,st-knowledge-base,planned
+DOC-07,docs,Skill Builder,Create new st- skills from the hub template,st-skill-builder,implemented
