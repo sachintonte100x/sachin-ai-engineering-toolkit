@@ -52,7 +52,7 @@ Required sections are enforced by `tools/validate.py`.
 |---|---|---|
 | Structure, naming, portability, registry consistency | `tools/validate.py` | locally + CI |
 | Generated files current | `tools/build.py --check` | locally + CI |
-| Script and hook behaviour | `tests/test_toolkit.py` | locally + CI (Linux + Windows, Python 3.9 and 3.13) |
+| Script and hook behaviour | `tests/test_toolkit.py` | locally + CI (Linux + Windows, Python 3.10 and 3.13) |
 | Plugin/marketplace schema | `claude plugin validate .` | locally |
 | Skill behaviour | `tests/skill-tests/*.md` scenarios | manually, results recorded |
 | No secrets committed | `scan_secrets.py` | CI |

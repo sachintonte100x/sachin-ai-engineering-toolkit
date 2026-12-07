@@ -5,7 +5,7 @@
 |---|---|---|---|
 | Claude Code + your own Claude plan or Anthropic API key | Yes | `claude --version` | https://docs.claude.com/en/docs/claude-code |
 | Git | Yes (for marketplace/clone installs) | `git --version` | https://git-scm.com |
-| Python 3.9+ | Recommended | `python --version` or `python3 --version` | https://www.python.org/downloads/ (Windows: tick "Add python.exe to PATH") |
+| Python 3.10+ | Recommended | `python --version` or `python3 --version` | https://www.python.org/downloads/ (Windows: tick "Add python.exe to PATH") |
 | Git for Windows (Git Bash) | Windows, for hooks | `bash --version` in PowerShell | https://git-scm.com/download/win |
 
 This toolkit does not include Claude access, API credits or third-party accounts. Usage of Claude is billed by Anthropic under your own plan.
@@ -83,7 +83,7 @@ Copied skills: re-run the install script (it keeps a `.bak` of the old copy) or 
 | Problem | Fix |
 |---|---|
 | Skill does not trigger | Call it directly with `/st-ai-toolkit:<name>`; include words from its description in your request; check `/plugin` Errors tab |
-| "Python 3 not found; safety hook skipped" | Install Python 3.9+ and make sure `python3` or `python` is on PATH |
+| "Python 3 not found; safety hook skipped" | Install Python 3.10+ and make sure `python3` or `python` is on PATH |
 | Hook errors on Windows | Install Git for Windows; restart Claude Code |
 | Script can't fetch a site (403/429) | The site blocks bots. Save the page HTML and use `--html page.html` |
 | Want to turn the hook off temporarily | Start Claude Code with environment variable `ST_GUARD_DISABLE=1` |

@@ -9,5 +9,5 @@ done
 if command -v py >/dev/null 2>&1; then
   exec py -3 "$@"
 fi
-echo "[st-ai-toolkit] Python 3 not found; safety hook skipped. Install Python 3.9+ to enable it." >&2
+echo "[st-ai-toolkit] Python 3 not found; safety hook skipped. Install Python 3.10+ to enable it." >&2
 exit 0

@@ -8,7 +8,7 @@ The complete Sachin AI Engineering Toolkit as one Claude Code plugin: 21 `st-` s
 - **Safety hook** (PreToolUse on Bash/Write/Edit): blocks commands such as `rm -rf /`, asks before force pushes, destructive SQL, `wp db reset`, `curl | sh` and similar, and refuses to write likely secrets into source files.
 
 ## Setup
-Requires Claude Code with your own Claude plan or API key. Python 3.9+ is recommended for the helper scripts and hook (the hook is skipped silently without Python). On Windows, install Git for Windows so hook commands can run.
+Requires Claude Code with your own Claude plan or API key. Python 3.10+ is recommended for the helper scripts and hook (the hook is skipped silently without Python). On Windows, install Git for Windows so hook commands can run.
 
 Install:
 ```

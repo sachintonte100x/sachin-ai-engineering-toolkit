@@ -3,6 +3,9 @@
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+### Changed
+- Minimum Python is now 3.10 (3.9 is end-of-life and no longer available on GitHub's Ubuntu runners).
+- CI uses actions/checkout@v5 and actions/setup-python@v6 (Node 24).
 
 ## [0.1.0] - 2026-12-07
 ### Added

@@ -42,7 +42,7 @@ This repository is free, but it is a set of instructions and scripts. **It does 
 |---|---|---|
 | **Claude Code** with your own Claude account (Pro, Max, Team or Enterprise plan) or an Anthropic API key | Runs the skills and agents | Paid by you to Anthropic — see https://claude.com/pricing |
 | **Git** | To install from GitHub | Free |
-| **Python 3.9+** (recommended) | Helper scripts and safety hooks. Without it, skills still work; the hook simply skips its checks | Free |
+| **Python 3.10+** (recommended) | Helper scripts and safety hooks. Without it, skills still work; the hook simply skips its checks | Free |
 | On Windows: **Git for Windows** (Git Bash) | Claude Code uses it to run hook commands | Free |
 | Optional integrations: GitHub, Google Analytics, Search Console, WordPress, Playwright, n8n… | Let skills read real data | Your own accounts and credentials; some services are paid |
 
