@@ -51,3 +51,28 @@ Replace the CAPITALISED placeholders with your details.
 
 ## Extending the toolkit
 - "Use st-skill-builder to add st-n8n-automation from the roadmap."
+
+## Documents (Word, PDF, Excel, PowerPoint)
+- "Research the scope for EV charging stations in Madhya Pradesh and give me a PDF report, Word file, Excel data sheet and 12-slide deck."
+- "Write a proposal for a ₹30,000/month website care plan for ACME as a Word document with pricing table."
+- "Create a designed PDF of this audit (attached notes) with charts. Then merge it with the brief.pdf and add page numbers."
+- "Build an Excel revenue model with GST, client growth and break-even, plus a dashboard. Audit it for errors."
+- "Make a 10-slide pitch deck for my Digital City idea with speaker notes."
+
+## Video
+- "Make a video: 5 AI tools every small business should know."
+- "एक 60 सेकंड का हिंदी Reel बनाओ: डिजिटल पेमेंट में धोखाधड़ी से कैसे बचें। मेरी आवाज़ की रिकॉर्डिंग recordings/ फोल्डर में है।"
+- "Turn deck.pptx into a narrated YouTube video using the speaker notes."
+
+## 3D websites
+- "Build a 3D personal-brand website with a scroll-animated hero that loads fast on Android phones."
+- "Check models/hero.glb and tell me how to make it smaller."
+
+## Technology choices
+- "Which CRM should a 10-person agency in India use? Budget ₹5,000/month."
+- "Find open-source alternatives to Zapier and check their GitHub health."
+
+## Careers
+- "Improve my resume for this job description and show the ATS score before and after."
+- "Find verified web developer jobs in Bhopal and Indore posted this week; rank them by fit."
+- "Prepare me for a Digital Marketing Executive interview on Monday and run a mock interview."

@@ -1,0 +1,11 @@
+# Optional Python packages used by the helper scripts (the core SEO/schema/secret/guard scripts need none).
+# Install all:  pip install -r requirements.txt
+python-docx>=1.1        # st-word-document-builder, st-resume-ats (.docx)
+python-pptx>=1.0        # st-presentation-builder
+openpyxl>=3.1           # st-excel-model-builder
+reportlab>=4.0          # st-pdf-report-builder (reports, watermark, page numbers)
+pypdf[crypto]>=4.0      # st-pdf-report-builder (PDF tools), st-resume-ats (.pdf)
+matplotlib>=3.7         # charts in PDF reports
+pdfplumber>=0.11        # optional: table extraction from PDFs
+# Optional tools (install separately): ffmpeg (st-video-creator), LibreOffice (previews, Excel recalculation),
+# Node.js + @gltf-transform/cli (st-3d-website), edge-tts (pip, free neural voices, needs internet)

@@ -54,6 +54,17 @@ Task/Agent delegation to st- agents, Read/Grep/Glob for context, WebSearch/WebFe
 | English blog content | st-blog-writer | st-content-researcher |
 | Hindi content | st-hindi-content-writer | st-content-researcher |
 | New skills for this toolkit | st-skill-builder | st-docs-engineer |
+| Find/compare tools and technologies | st-technology-scout | st-research-analyst |
+| Word documents (.docx) | st-word-document-builder | st-document-designer |
+| PDF reports and PDF tasks | st-pdf-report-builder | st-document-designer |
+| Excel models, trackers, dashboards | st-excel-model-builder | st-document-designer |
+| PowerPoint decks | st-presentation-builder | st-document-designer |
+| Research pack in many formats | st-research-deliverables | st-document-designer |
+| 3D / WebGL websites | st-3d-website | st-wordpress-engineer |
+| Videos from a title | st-video-creator | st-media-producer |
+| Resume, CV, LinkedIn, cover letter | st-resume-ats | st-career-coach |
+| Job, internship, freelance search | st-job-search | st-career-coach |
+| Interview preparation | st-interview-coach | st-career-coach |
 
 ## Workflow
 1. **Restate the goal** in one or two lines and list assumptions. Ask at most one clarifying question, and only if a wrong guess would be expensive.

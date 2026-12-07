@@ -8,6 +8,9 @@ Repository, marketplace, plugin, registry, templates, validator, CI, safety hook
 ## Phase 2 — Core skills ✅ (v0.1.0, implemented)
 Deep research · software architecture · PHP · WordPress · Python · code review · technical SEO · AEO/GEO · schema · Core Web Vitals · AI apps · GA4/GTM · QA automation · bug investigation · WordPress security · secret detection · documentation · blog writer · Hindi writer · skill builder · orchestrator.
 
+## Phase 2b — Deliverables, media and careers ✅ (v0.2.0, implemented)
+Word, PDF, Excel, PowerPoint builders and research packs · video creator (16 types) · 3D websites · technology scout · resume/ATS, job search, interview coach · 3 new agents.
+
 ## Phase 3 — Prove the core (next)
 - Run every scenario in `tests/skill-tests/` on the current Claude Code version; record results; move skills to `tested`.
 - Use the toolkit on at least two real projects per skill; move to `verified`.
@@ -18,7 +21,8 @@ Deep research · software architecture · PHP · WordPress · Python · code rev
 - Search Console via exports first; evaluate community MCP servers.
 
 ## Phase 5 — Next skills (priority order)
-1. `st-javascript-engineering` (DEV-03)
+1. `st-social-creatives` (MED-06) and `st-career-roadmap` (CAR-06)
+2. `st-javascript-engineering` (DEV-03)
 2. `st-database-engineering` (DEV-05)
 3. `st-accessibility-audit` (WEB-08 / QA-08)
 4. `st-internal-linking` and `st-keyword-intelligence` (SEO-06, SEO-07)

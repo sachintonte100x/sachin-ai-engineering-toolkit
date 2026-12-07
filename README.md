@@ -1,13 +1,13 @@
 # Sachin AI Engineering Toolkit
 
-**Turn Claude Code into a small senior engineering team** for websites, software, SEO, analytics, AI apps, security, testing, content and documentation.
+**Turn Claude Code into a small senior team** for websites, 3D sites, software, SEO, analytics, AI apps, security, testing, Word/PDF/Excel/PowerPoint deliverables, videos, careers, content and documentation.
 
-21 expert **skills**, 12 specialist **agents**, a **safety guard** and 3 **helper scripts**, all named with the `st-` prefix, free and open source.
+32 expert **skills**, 15 specialist **agents**, a **safety guard** and 15 tested **helper scripts**, all named with the `st-` prefix, free and open source.
 
 Built by **[Sachin Tonte](https://www.sachintonte.in/about)** · Technology & AI Innovation Enthusiast · Ganj Basoda, Madhya Pradesh, India · MIT licence
 
 [![Validate](https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/actions/workflows/validate.yml/badge.svg)](https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/actions/workflows/validate.yml)
-![Skills](https://img.shields.io/badge/skills-21-blue) ![Agents](https://img.shields.io/badge/agents-12-purple) ![License](https://img.shields.io/badge/license-MIT-green)
+![Skills](https://img.shields.io/badge/skills-32-blue) ![Agents](https://img.shields.io/badge/agents-15-purple) ![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
 
@@ -20,8 +20,8 @@ Built by **[Sachin Tonte](https://www.sachintonte.in/about)** · Technology & AI
 5. [Installation (4 ways)](#5-installation)
 6. [Quick start: your first 5 minutes](#6-quick-start)
 7. [How to use it: 3 ways to call a skill](#7-how-to-use-it)
-8. [All 21 skills: purpose, when to use, example, output](#8-all-21-skills)
-9. [All 12 agents: purpose and when to use](#9-all-12-agents)
+8. [All 32 skills: purpose, when to use, example, output](#8-all-32-skills)
+9. [All 15 agents: purpose and when to use](#9-all-15-agents)
 10. [Helper scripts](#10-helper-scripts)
 11. [Safety guard and permission rules](#11-safety-guard-and-permission-rules)
 12. [Complete workflows (step by step)](#12-complete-workflows)
@@ -47,7 +47,7 @@ Out of the box, Claude Code is a smart generalist. **This toolkit gives it profe
 - **Safe**: risky actions (deleting, deploying, publishing) always need your approval.
 - **Complete**: each task ends with a clear deliverable: a report, code with tests, a plan, a document.
 
-Think of it as hiring a team: a researcher, an architect, a WordPress developer, a Python/AI engineer, an SEO analyst, a marketing-technology engineer, a data analyst, a QA engineer, a security analyst, a DevOps engineer, a content writer and a documentation writer. All of them work inside Claude Code, and you lead them in plain English or Hindi.
+Think of it as hiring a team: a researcher, an architect, a WordPress developer, a Python/AI engineer, an SEO analyst, a marketing-technology engineer, a data analyst, a QA engineer, a security analyst, a DevOps engineer, a content writer, a documentation writer, a document designer, a video producer and a career coach. All of them work inside Claude Code, and you lead them in plain English or Hindi.
 
 ## 2. Who is it for and what problems does it solve?
 
@@ -58,7 +58,9 @@ Think of it as hiring a team: a researcher, an architect, a WordPress developer,
 | A **business owner** | Understand why your site isn't ranking, track leads properly, check your site is secure |
 | A **marketer** | Get answer-ready content, AI-search (ChatGPT, Gemini, AI Overviews) visibility, a correct measurement plan |
 | A **student or learner** | See how professionals approach each kind of task; every skill is a readable, step-by-step method |
-| A **content creator (English/Hindi)** | Researched, fact-checked articles and Hindi voiceover scripts that sound natural |
+| A **content creator (English/Hindi)** | Researched, fact-checked articles, Hindi scripts and complete videos made from just a title |
+| A **job seeker or student** | ATS-friendly resumes, verified job leads, interview practice, and complete project reports with presentations |
+| A **consultant or founder** | Research packs as PDF + Word + Excel + PowerPoint, financial models, pitch decks, technology choices |
 
 Common problems it solves:
 - "My website is not showing on Google." → `st-technical-seo-audit`
@@ -68,13 +70,18 @@ Common problems it solves:
 - "Is my WordPress site hacked or secure?" → `st-wordpress-security`
 - "I'm about to make my code public. Are any passwords inside?" → `st-secret-detection`
 - "I need a full website built properly, end to end." → `st-orchestrator`
+- "Research this project and give me a report, Excel and presentation." → `st-research-deliverables`
+- "Make a video on this title." → `st-video-creator`
+- "Which tool should we use?" → `st-technology-scout`
+- "Improve my resume for this job." → `st-resume-ats`
+- "I want a 3D website." → `st-3d-website`
 
 ## 3. Key ideas in 2 minutes
 
 | Building block | What it is | Analogy | In this toolkit |
 |---|---|---|---|
-| **Skill** | A folder with a `SKILL.md` file: an expert procedure Claude loads when your request matches it | An expert's playbook | 21 skills, e.g. `st-technical-seo-audit` |
-| **Agent** (subagent) | A separate Claude worker with its own role, tool limits and context window | A specialist team member | 12 agents, e.g. `st-seo-analyst` |
+| **Skill** | A folder with a `SKILL.md` file: an expert procedure Claude loads when your request matches it | An expert's playbook | 32 skills, e.g. `st-technical-seo-audit` |
+| **Agent** (subagent) | A separate Claude worker with its own role, tool limits and context window | A specialist team member | 15 agents, e.g. `st-seo-analyst` |
 | **Hook** | A script Claude Code runs automatically before certain actions | A safety officer | `guard.py` blocks or questions dangerous commands |
 | **Helper script** | A small Python program a skill runs for exact measurements | A measuring instrument | SEO checker, schema checker, secret scanner |
 | **Plugin / marketplace** | The package format Claude Code installs from GitHub | An app store listing | Install everything, or one skill at a time |
@@ -90,6 +97,11 @@ Common problems it solves:
 | **Claude Code** with your own Claude plan (Pro, Max, Team, Enterprise) **or** an Anthropic API key | Yes | Runs the skills and agents | Paid by you to Anthropic: see [claude.com/pricing](https://claude.com/pricing) |
 | **Git** | Yes, for installing from GitHub | Downloads the toolkit | Free |
 | **Python 3.10+** | Recommended | Helper scripts and safety guard. Without it, skills still work and the guard is skipped | Free |
+| Python packages: `pip install -r requirements.txt` | For Word/PDF/Excel/PowerPoint scripts | python-docx, python-pptx, openpyxl, reportlab, pypdf, matplotlib | Free |
+| **ffmpeg** | For videos | Renders MP4 (Windows: `winget install Gyan.FFmpeg`) | Free |
+| **LibreOffice** | Optional | Page previews and Excel recalculation checks | Free |
+| **Node.js** | Optional | 3D sites (React Three Fiber) and 3D model optimisation | Free |
+| Voice/image services (e.g. ElevenLabs) | Optional | Studio-quality AI voices for videos | Paid by you; free alternatives included |
 | **Git for Windows** (Git Bash) | Windows only, recommended | Lets Claude Code run hook commands | Free |
 | Accounts for GitHub, Google Analytics, Search Console, WordPress, hosting… | Optional | Let skills read your real data | Your own accounts; some services are paid |
 
@@ -100,7 +112,7 @@ Your passwords and keys stay on your computer. The toolkit never sends your data
 Choose **one** way.
 
 ### Way 1: Whole toolkit (recommended)
-Everything: 21 skills, 12 agents and the safety guard. Inside Claude Code type:
+Everything: 32 skills, 15 agents and the safety guard. Inside Claude Code type:
 ```
 /plugin marketplace add sachintonte100x/sachin-ai-engineering-toolkit
 /plugin install st-ai-toolkit@sachin-ai-engineering-toolkit
@@ -184,7 +196,7 @@ For big, multi-part jobs, start with the orchestrator: *"Plan and build … use 
 
 ---
 
-## 8. All 21 skills
+## 8. All 32 skills
 
 Each skill below shows its **purpose**, **when to use it**, an **example prompt** and **what you get**. Every skill also contains quality standards, safety rules, error handling and a verification step. Open any `SKILL.md` to read the full method.
 
@@ -336,9 +348,86 @@ Each skill below shows its **purpose**, **when to use it**, an **example prompt*
 - **Example:** `Use st-skill-builder to add st-n8n-automation from the roadmap.`
 - **You get:** new skill files, test scenarios, registry and changelog updates, validator results.
 
+### 🔭 Technology scouting
+
+#### `st-technology-scout`: find the right technology
+- **Purpose:** finds and compares tools, SaaS, frameworks, libraries, APIs, AI models and platforms for your need, with a weighted scorecard, 1- and 3-year cost (INR/USD), open-source health checks (`repo_health.py`), risks, exit plan, proof-of-concept plan and an optional tech radar (adopt/trial/assess/hold).
+- **Use when:** "Which tool should we use?", "alternatives to X", "latest technology for Y", build-or-buy decisions, choosing a CRM/CMS/LMS/AI model/hosting.
+- **Example:** `What is the best CRM for a 10-person agency in India? Budget ₹5,000/month. Must integrate with WhatsApp and GA4.`
+- **You get:** bottom line, candidates table, scorecard with arithmetic, TCO table, recommendation and runner-up, risks, POC plan, dated sources.
+
+### 📄 Documents and office deliverables (Word, PDF, Excel, PowerPoint)
+
+#### `st-research-deliverables`: one research project, every format
+- **Purpose:** researches a project or topic in depth and delivers a consistent pack: **PDF report, editable Word report, Excel data book/model, PowerPoint deck, one-page brief** and optional Hindi version, all built from one verified source of truth, with a consistency check so numbers match everywhere.
+- **Use when:** project reports (college, startup, CSR, government proposals), market or feasibility studies, technology evaluations, client audits needing a report and a deck.
+- **Example:** `Research rooftop solar adoption in Madhya Pradesh and give me a PDF report, Word file, Excel data sheet and a 12-slide presentation.`
+- **You get:** a project folder (brief, sources, master content, data, outputs) and all files, plus key findings, confidence and limitations.
+
+#### `st-word-document-builder`: professional Word documents
+- **Purpose:** reports, proposals, quotations, business plans, government representations, SOPs, manuals, research papers and resumes as polished .docx: cover page, table of contents, styled headings, tables with shaded headers, charts, callouts, headers/footers, "Page X of Y", company templates and correct **Hindi fonts**. Built with `md_to_docx.py`, checked page by page with `preview_office.py`.
+- **Use when:** anything the user will edit, print, sign or submit as Word.
+- **Example:** `Write a formal representation letter to the District Collector about a Digital City pilot, as a Word file, in English and Hindi.`
+- **You get:** the .docx (and PDF if asked), page count, and a list of `[[TO FILL]]` placeholders.
+
+#### `st-pdf-report-builder`: designed PDF reports + every PDF task
+- **Purpose:** print-ready PDF reports (branded cover, clickable contents, bookmarks, numbered headings, charts from data, tables, callouts) with `build_pdf_report.py`, and a complete PDF toolkit with `pdf_tools.py`: **info, merge, split, burst, rotate, watermark, page numbers, password protection (AES-256), compression, metadata, text and table extraction, scanned-PDF detection.**
+- **Use when:** final reports, audit reports, e-books, monthly client reports; combining, splitting, protecting or extracting from PDFs.
+- **Example:** `Create a designed PDF of our SEO audit with charts, then merge it with the client brief and add page numbers.`
+- **You get:** PDF files with clear names, page count and size, and the Markdown source to regenerate.
+
+#### `st-excel-model-builder`: formula-driven Excel that can be trusted
+- **Purpose:** financial models (revenue, P&L, cash flow, GST, EMI, break-even), budgets, pricing calculators, project trackers, research data books and KPI dashboards: Inputs/Calc/Outputs/Checks sheets, blue-input convention, Excel Tables, named ranges, validation dropdowns, conditional formatting and native charts (`build_xlsx.py`). Then `xlsx_audit.py --recalc` finds **#REF!/#DIV/0! errors, hard-coded numbers in formulas, broken copy-downs, volatile functions and external links**.
+- **Use when:** any spreadsheet model, tracker or dashboard; checking someone's workbook.
+- **Example:** `Build a 12-month revenue model for my agency: retainers, client growth, GST, team costs, break-even, with a dashboard.`
+- **You get:** the .xlsx, an audit with 0 critical issues, and a "how to use" note listing input cells.
+
+#### `st-presentation-builder`: story-driven PowerPoint decks
+- **Purpose:** pitch decks, proposals, research and training presentations, committee briefings: storyline of action titles, consistent theme, 13 slide types (title, agenda, section, bullets, two-column, stats, editable native charts, table, image, quote, timeline, closing…), speaker notes, slide numbers (`build_pptx.py`), then a rendered contact sheet to check every slide (`preview_office.py`).
+- **Use when:** any presentation or slide deck.
+- **Example:** `Create a 12-slide investor pitch deck for my Digital City startup with traction chart and the ask.`
+- **You get:** the .pptx, a preview contact sheet, the outline with speaker notes, and placeholders to replace.
+
+### 🧊 3D websites
+
+#### `st-3d-website`: impressive and still fast
+- **Purpose:** 3D and immersive websites with Three.js, React Three Fiber + drei, GSAP scroll animation, Spline and `<model-viewer>` (AR product viewers): HTML-first content for SEO, a ready **starter page** (`assets/starter/index.html`), 3D model inspection and optimisation (`glb_inspect.py` + gltf-transform: Draco/Meshopt, WebP/KTX2), mobile performance budgets, reduced-motion and WebGL fallbacks, WordPress embedding.
+- **Use when:** 3D portfolios and personal brand sites, product viewers, scroll storytelling, slow 3D sites.
+- **Example:** `Build a premium 3D personal-brand website with a scroll-animated hero, about, work and contact sections. Must load fast on Android phones.`
+- **You get:** the project, optimised models, README with run/deploy steps, and a performance report (payload, LCP, FPS).
+
+### 💼 Career and jobs
+
+#### `st-resume-ats`: resumes that pass ATS and impress humans
+- **Purpose:** ATS-friendly resumes/CVs, cover letters and LinkedIn profiles tailored to a job description, with `ats_match.py` scoring (matched and missing keywords, sections, contact details, numbers in bullets, risky formatting) before and after. Fresher and experienced formats; India and international styles.
+- **Use when:** new resume, rewrite, tailoring for a job, cover letter, LinkedIn profile.
+- **Example:** `Improve my resume for this Digital Marketing Executive job (JD attached). I'm a BBA fresher with one internship.`
+- **You get:** .docx + PDF resume, before/after ATS score, cover letter and LinkedIn text if asked, numbers marked `[[confirm]]`. Never invents experience.
+
+#### `st-job-search`: smart and safe job hunting
+- **Purpose:** finds and verifies jobs, internships, freelance work and **government vacancies (official sites only)**, scores fit, researches companies and salaries, plans referrals, drafts outreach for you to send, tracks applications (`assets/job-tracker.csv`) and **warns about job scams**.
+- **Use when:** looking for a job/internship/clients, checking if an offer is real, salary negotiation.
+- **Example:** `Find SEO and digital marketing jobs in Bhopal and Indore posted this week and rank them by fit to my resume.`
+- **You get:** a verified, ranked job table, application plan with referral messages, tracker file, salary range with sources, scam warnings.
+
+#### `st-interview-coach`: walk in prepared
+- **Purpose:** company/role research brief, likely questions (HR, behavioural, technical, case, government/PSU panel), STAR story bank from your real experience, mock interviews with scored feedback (English or Hindi), questions to ask, day-of checklist and thank-you note.
+- **Use when:** an interview is coming, you want mock practice, or need help with a specific question.
+- **Example:** `I have an interview for a WordPress developer role on Monday. Prepare me and run a mock interview.`
+- **You get:** brief, question map, STAR stories, answer drafts in your words, mock scorecard, checklist.
+
+### 🎬 Video and media
+
+#### `st-video-creator`: just write a title, get a video
+- **Purpose:** a complete video studio: from a **title** it chooses the type, language and format, writes the script with a 3-second hook, builds a storyboard, prepares the voiceover (your own recordings, an AI voice, or captions-only), and renders the MP4 with animated text, **coloured captions**, brand line, disclaimer footer, background music auto-ducked under the voice, photo/video backgrounds with motion, progress bar, plus **SRT captions, YouTube chapters and a thumbnail** (`render_video.py`, `make_voiceover.py`). Hindi captions render correctly.
+- **16 video types:** explainer · YouTube Shorts / Instagram Reels · Hindi info video · top-N list · motivational/quote · product/service promo · tutorial/how-to · news-style update · slideshow/photo story · data story · event invitation · lesson/class · testimonial (real only) · announcement · presentation-to-video · podcast audiogram. Formats 16:9, 9:16, 1:1, 4:5.
+- **Use when:** any video request: "make a video on…", Reels/Shorts, WhatsApp status, class lessons, promos.
+- **Example:** `Make a 60-second Hindi Reel: "डिजिटल पेमेंट में धोखाधड़ी से कैसे बचें" with my own voice recordings.`
+- **You get:** MP4 + SRT + chapters + thumbnail, plus title, description, hashtags and the asset licence list.
+
 ---
 
-## 9. All 12 agents
+## 9. All 15 agents
 
 Agents are specialist workers. Each has its own role, a limited set of tools, restrictions on risky actions and a duty to verify its work. Ask for one by name, or let `st-orchestrator` delegate.
 
@@ -356,6 +445,9 @@ Agents are specialist workers. Each has its own role, a limited set of tools, re
 | `st-devops-engineer` | Build, deploy, observe, recover | Hosting plans, Docker, CI/CD, DNS/SSL, backups, monitoring | (method built into the agent) | Deploying, DNS changes, deleting resources |
 | `st-content-researcher` | Accurate, original content | Blogs, website copy, Hindi content, scripts, fact-checks | st-blog-writer, st-hindi-content-writer | Publishing to any CMS or social account |
 | `st-docs-engineer` | Documentation and toolkit upkeep | READMEs, guides, handovers, new st- skills | st-technical-documentation, st-skill-builder | Publishing docs or pushing to remote repos |
+| `st-document-designer` | Polished office deliverables | Word, PDF, Excel, PowerPoint, research packs | st-word-document-builder, st-pdf-report-builder, st-excel-model-builder, st-presentation-builder, st-research-deliverables | Emailing/uploading documents, overwriting originals |
+| `st-media-producer` | Videos from a title | Shorts, Reels, explainers, Hindi videos, captions, thumbnails | st-video-creator | Spending paid credits, uploading/publishing |
+| `st-career-coach` | Honest, effective job search | Resumes, LinkedIn, job search, interviews, salary | st-resume-ats, st-job-search, st-interview-coach | Submitting applications or sending messages |
 
 **Example of parallel agents:**
 ```
@@ -364,13 +456,25 @@ Use st-research-analyst and st-seo-analyst in parallel: research our 3 competito
 
 ## 10. Helper scripts
 
-Small Python programs (standard library only, nothing to install) that give the skills exact measurements. You can also run them yourself.
+Python programs that give the skills exact measurements or build the actual files. The SEO, schema, secret, 3D, ATS and repo-health scripts need nothing extra; the document scripts need `pip install -r requirements.txt`; the video scripts need ffmpeg. Run any of them yourself with `--help`.
 
 | Script | Purpose | Example |
 |---|---|---|
 | `st-technical-seo-audit/scripts/seo_audit.py` | Checks one page: status, redirects, HTTPS, noindex, canonical, title, description, H1, viewport, lang, images without alt, links, Open Graph, JSON-LD, word count, plus robots.txt and sitemaps | `python plugins/st-ai-toolkit/skills/st-technical-seo-audit/scripts/seo_audit.py https://example.com --format md` |
 | `st-schema-engineering/scripts/extract_schema.py` | Extracts JSON-LD (including `@graph`) and checks required and recommended properties for common types | `python plugins/st-ai-toolkit/skills/st-schema-engineering/scripts/extract_schema.py https://example.com --format md` |
 | `st-secret-detection/scripts/scan_secrets.py` | Finds API keys, tokens, private keys and hard-coded passwords; output is redacted | `python plugins/st-ai-toolkit/skills/st-secret-detection/scripts/scan_secrets.py .` |
+| `st-word-document-builder/scripts/md_to_docx.py` | Markdown → designed Word document (cover, TOC, tables, images, callouts, Hindi fonts, page X of Y) | `python …/md_to_docx.py report.md -o report.docx --toc` |
+| `st-pdf-report-builder/scripts/build_pdf_report.py` | Markdown → designed PDF report with TOC, bookmarks and charts | `python …/build_pdf_report.py report.md -o report.pdf --number-headings` |
+| `st-pdf-report-builder/scripts/pdf_tools.py` | info, merge, split, burst, rotate, watermark, number, text/tables, protect, compress, meta | `python …/pdf_tools.py merge a.pdf b.pdf -o all.pdf` |
+| `st-excel-model-builder/scripts/build_xlsx.py` | JSON spec → Excel model (tables, formulas, named ranges, validation, charts) | `python …/build_xlsx.py model.json -o model.xlsx` |
+| `st-excel-model-builder/scripts/xlsx_audit.py` | Recalculates and audits a workbook for errors and hard-coded numbers | `python …/xlsx_audit.py model.xlsx --recalc` |
+| `st-presentation-builder/scripts/build_pptx.py` | JSON outline → designed PowerPoint with native charts and notes | `python …/build_pptx.py deck.json -o deck.pptx` |
+| `st-presentation-builder/scripts/preview_office.py` | Renders pptx/docx/xlsx/pdf pages to PNG + contact sheet | `python …/preview_office.py deck.pptx` |
+| `st-video-creator/scripts/render_video.py` | Storyboard JSON → MP4 + SRT + chapters + thumbnail | `python …/render_video.py storyboard.json --preview` |
+| `st-video-creator/scripts/make_voiceover.py` | Attach your recordings or a TTS voice to every scene | `python …/make_voiceover.py storyboard.json --recordings recordings/` |
+| `st-3d-website/scripts/glb_inspect.py` | 3D model size, triangles, textures, compression verdict + fix commands | `python …/glb_inspect.py model.glb` |
+| `st-resume-ats/scripts/ats_match.py` | Resume vs job description: keyword match, sections, impact, format risks | `python …/ats_match.py resume.docx job.txt` |
+| `st-technology-scout/scripts/repo_health.py` | GitHub project health: activity, releases, licence, verdict | `python …/repo_health.py mrdoob/three.js` |
 
 Useful options: `--html saved-page.html` (offline, for sites that block bots), `--format json`, `--stdin` (e.g. `git diff --cached | python …/scan_secrets.py --stdin`). See real sample outputs in [examples/](examples/).
 
@@ -433,6 +537,24 @@ Uses **st-secret-detection**, **st-technical-documentation** and **st-code-revie
 Research and write a blog post "Website maintenance cost in India", then a 60-second Hindi voiceover version for Reels.
 ```
 
+### G. Research project pack (PDF + Word + Excel + PowerPoint)
+```
+Research "EV charging opportunities in Madhya Pradesh". I need a PDF report, an editable Word version, an Excel sheet with all data and a 12-slide presentation for the committee.
+```
+**st-research-deliverables** researches with sources, writes one master content file and data folder, builds every format with the document skills, checks numbers are identical in all files, and previews every page.
+
+### H. Video from just a title
+```
+Make a video: "5 AI tools every small business should know". Vertical for Reels, English, captions-only for now.
+```
+**st-video-creator** picks the format, writes the hook and script, builds the storyboard, renders a preview, then the final MP4 with captions, chapters, thumbnail, description and hashtags. Add your voice later with `make_voiceover.py --recordings`.
+
+### I. Job hunt, start to offer
+```
+I'm a BCA graduate in Bhopal looking for web developer jobs. Improve my resume, find 10 good openings, and prepare me for interviews.
+```
+**st-resume-ats** (ATS score before/after) → **st-job-search** (verified, ranked jobs, tracker, referral messages, scam checks) → **st-interview-coach** (brief, STAR stories, mock interview).
+
 More: [docs/USER-GUIDE.md](docs/USER-GUIDE.md) · ready-to-paste prompts: [examples/prompts.md](examples/prompts.md).
 
 ## 13. Connecting your real data
@@ -477,6 +599,17 @@ Setup commands, security checklist and test steps: [docs/INTEGRATIONS.md](docs/I
 | Write an English blog post | `st-blog-writer` |
 | Write Hindi content or scripts | `st-hindi-content-writer` |
 | Add a new skill to the toolkit | `st-skill-builder` |
+| Choose a tool or technology | `st-technology-scout` |
+| Get a research project as PDF + Word + Excel + PPT | `st-research-deliverables` |
+| Make a Word document | `st-word-document-builder` |
+| Make a PDF report / merge, split, protect PDFs | `st-pdf-report-builder` |
+| Build an Excel model, tracker or dashboard | `st-excel-model-builder` |
+| Make a PowerPoint presentation | `st-presentation-builder` |
+| Build a 3D website | `st-3d-website` |
+| Improve my resume or LinkedIn | `st-resume-ats` |
+| Find jobs safely | `st-job-search` |
+| Prepare for an interview | `st-interview-coach` |
+| Make a video from a title | `st-video-creator` |
 
 ## 15. Tips for best results
 
@@ -502,9 +635,13 @@ Setup commands, security checklist and test steps: [docs/INTEGRATIONS.md](docs/I
 
 **Can I use only one skill?** Yes. Use Way 2 or Way 3 of the installation.
 
+**Can it really make a video from just a title?** Yes: it writes the script, builds the storyboard and renders the MP4 with captions using ffmpeg. For a natural voice, record each scene yourself or use an AI voice service; otherwise it makes a captions-only video.
+
+**Do I need Microsoft Office?** No. The scripts create real .docx, .xlsx, .pptx and PDF files; open them in Microsoft Office, LibreOffice, Google Docs/Sheets/Slides or WPS.
+
 **Can I use it on claude.ai instead of Claude Code?** Yes, for skills: package them (Way 4) and upload where your plan allows. Agents and hooks are Claude Code features.
 
-**Are all 131 roadmap capabilities ready?** No. 21 skills are implemented and cover 31 capabilities fully and 23 partly. The rest are on the roadmap, honestly marked as planned. See [docs/STATUS.md](docs/STATUS.md).
+**Are all 154 roadmap capabilities ready?** No. 32 skills are implemented and cover 49 capabilities fully and 26 partly. The rest are on the roadmap, honestly marked as planned. See [docs/STATUS.md](docs/STATUS.md).
 
 **Can I change the skills for my company?** Yes. Fork the repo and edit the `SKILL.md` files, or use `st-skill-builder`. Keep client-confidential details out of public forks.
 
@@ -519,6 +656,10 @@ Setup commands, security checklist and test steps: [docs/INTEGRATIONS.md](docs/I
 | SEO script gets 403/429 | The site blocks bots. Save the page (Ctrl+S) and run with `--html page.html` |
 | The guard blocks something you really need | Read its message. For secrets, use a `.env` file. For a confirmed false positive, add `st-secret-scan: ignore` on that line. Or run that session with `ST_GUARD_DISABLE=1` |
 | PowerShell won't run the install script | Run `Set-ExecutionPolicy -Scope Process Bypass` in that window first |
+| "python-docx / openpyxl / python-pptx / reportlab is required" | `pip install -r requirements.txt` |
+| Video: "ffmpeg not found" | Install ffmpeg (Windows: `winget install Gyan.FFmpeg`) and restart the terminal |
+| Video shows boxes instead of Hindi | Set `"font": "Nirmala UI"` in the storyboard theme, or put a Devanagari font in `fonts/` and set `"fonts_dir": "fonts"` |
+| Word contents page is empty | In Word press Ctrl+A then F9 to update fields |
 
 ## 18. Repository structure
 
@@ -527,25 +668,26 @@ sachin-ai-engineering-toolkit/
 ├── README.md                     ← this guide
 ├── .claude-plugin/marketplace.json   install catalogue: whole toolkit + every single skill (generated)
 ├── plugins/st-ai-toolkit/        the plugin
-│   ├── skills/st-*/              21 skills: SKILL.md + references/ + scripts/
-│   ├── agents/st-*.md            12 agents
+│   ├── skills/st-*/              32 skills: SKILL.md + references/ + scripts/ + assets/
+│   ├── agents/st-*.md            15 agents
 │   ├── hooks/hooks.json          safety guard configuration
 │   └── scripts/guard.py          safety guard logic
-├── registry/                     15 departments + 131-capability roadmap (CSV)
+├── registry/                     18 departments + 154-capability roadmap (CSV)
 ├── docs/                         INSTALL, USER-GUIDE, ARCHITECTURE, INTEGRATIONS, ROADMAP, STATUS
 ├── templates/                    skill, agent, project CLAUDE.md, audit report, optional lint hooks
 ├── examples/                     ready prompts + real sample outputs
 ├── tests/                        unit tests + per-skill test scenarios
 ├── tools/                        validate.py, build.py, package_skills.py
+├── requirements.txt              optional Python packages for the document/video scripts
 ├── install/                      copy-install scripts (PowerShell and bash)
 ├── SECURITY.md · CONTRIBUTING.md · CHANGELOG.md · LICENSE · CLAUDE.md
 ```
 
 ## 19. Roadmap and status
 
-- **Now (v0.1):** 21 skills implemented and validated; scripts and guard unit-tested; CI on Windows and Linux.
+- **Now (v0.2):** 32 skills implemented and validated; 15 helper scripts and the guard unit-tested (40 tests); CI on Windows and Linux.
 - **Next:** run every skill's test scenarios and record results (→ "tested"), then use the skills on real projects (→ "verified").
-- **Coming skills:** JavaScript, databases, accessibility, internal linking, keyword research, n8n automation, release validation, dependency audit, SQL analytics, Looker Studio, Docker, CI/CD, MVP builder.
+- **Coming skills:** social creatives & thumbnails, career roadmap, JavaScript, databases, accessibility, internal linking, keyword research, n8n automation, release validation, dependency audit, SQL analytics, Looker Studio, Docker, CI/CD, MVP builder.
 
 Status meanings: planned → in-development → implemented → tested → verified. Nothing is marked tested or verified without evidence. Live dashboard: [docs/STATUS.md](docs/STATUS.md) · plan: [docs/ROADMAP.md](docs/ROADMAP.md).
 

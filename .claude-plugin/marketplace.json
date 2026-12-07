@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "sachin-ai-engineering-toolkit",
   "description": "Sachin Tonte's AI Engineering Toolkit: install the whole st- toolkit (skills, agents, safety hooks) or any single st- skill.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "owner": {
     "name": "Sachin Tonte",
     "url": "https://www.sachintonte.in/about"
@@ -12,7 +12,7 @@
       "name": "st-ai-toolkit",
       "displayName": "Sachin AI Engineering Toolkit",
       "source": "./plugins/st-ai-toolkit",
-      "description": "The complete toolkit: 21 st- skills, 12 specialist agents and safety hooks.",
+      "description": "The complete toolkit: 32 st- skills, 15 specialist agents and safety hooks.",
       "category": "development",
       "tags": [
         "skills",
@@ -28,8 +28,32 @@
         "qa",
         "security",
         "research",
-        "hindi"
+        "hindi",
+        "pdf",
+        "word",
+        "excel",
+        "powerpoint",
+        "video",
+        "resume",
+        "3d",
+        "threejs"
       ]
+    },
+    {
+      "name": "st-3d-website",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-3d-website"
+      ],
+      "description": "Single skill: Design and build fast, accessible 3D and immersive websites - Three.js, React Three Fiber, drei, GSAP scroll animation, Spline embeds, 3D product viewers and portfolio heroes - with model optimisation (GLB, Draco, Meshopt, KTX2), mobile performance budgets, SEO-safe HTML content and fallbacks.",
+      "category": "web",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-3d-website"
     },
     {
       "name": "st-aeo-geo",
@@ -144,6 +168,22 @@
       "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-deep-research"
     },
     {
+      "name": "st-excel-model-builder",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-excel-model-builder"
+      ],
+      "description": "Single skill: Build advanced, formula-driven Excel workbooks - financial models, budgets, pricing calculators, forecasts, project trackers, research data books and KPI dashboards - with input/formula conventions, Excel Tables, named ranges, validation, conditional formatting and native charts, then audit them for errors.",
+      "category": "office",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-excel-model-builder"
+    },
+    {
       "name": "st-ga4-gtm-engineering",
       "source": "./",
       "skills": [
@@ -176,6 +216,38 @@
       "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-hindi-content-writer"
     },
     {
+      "name": "st-interview-coach",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-interview-coach"
+      ],
+      "description": "Single skill: Prepare for job interviews end to end - company and role research, likely questions (HR, behavioural, technical, case, government/PSU panel), STAR stories from the user's real experience, mock interviews with scored feedback, coding/system-design or portfolio walkthroughs, questions to ask, salary talk and thank-you notes, in English or Hindi.",
+      "category": "career",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-interview-coach"
+    },
+    {
+      "name": "st-job-search",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-job-search"
+      ],
+      "description": "Single skill: Run a smart, safe job search - find matching jobs, internships, freelance work and government vacancies, score fit, research companies and salaries, plan applications and referrals, write outreach messages, track everything in a spreadsheet, spot job scams and prepare offer negotiation.",
+      "category": "career",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-job-search"
+    },
+    {
       "name": "st-orchestrator",
       "source": "./",
       "skills": [
@@ -192,6 +264,22 @@
       "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-orchestrator"
     },
     {
+      "name": "st-pdf-report-builder",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-pdf-report-builder"
+      ],
+      "description": "Single skill: Produce designed, print-ready PDF reports (cover, clickable contents, bookmarks, charts, tables, callouts, page numbers) and handle any PDF task - merge, split, rotate, watermark, page numbers, password protection, compression, metadata, text and table extraction, scanned-PDF detection.",
+      "category": "office",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-pdf-report-builder"
+    },
+    {
       "name": "st-php-engineering",
       "source": "./",
       "skills": [
@@ -206,6 +294,22 @@
       },
       "license": "MIT",
       "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-php-engineering"
+    },
+    {
+      "name": "st-presentation-builder",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-presentation-builder"
+      ],
+      "description": "Single skill: Design advanced, story-driven PowerPoint decks (.pptx) - pitch decks, project and research presentations, client proposals, training sessions, government briefings and investor updates - with a consistent theme, editable native charts, stat tiles, timelines, tables and speaker notes, then render previews to check every slide.",
+      "category": "office",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-presentation-builder"
     },
     {
       "name": "st-python-engineering",
@@ -238,6 +342,38 @@
       },
       "license": "MIT",
       "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-qa-automation"
+    },
+    {
+      "name": "st-research-deliverables",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-research-deliverables"
+      ],
+      "description": "Single skill: Research any project or topic in depth and package it as a complete, consistent deliverable set - PDF report, editable Word report, Excel data book or model, PowerPoint deck, one-page brief and optional Hindi version - all built from one verified source of truth.",
+      "category": "office",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-research-deliverables"
+    },
+    {
+      "name": "st-resume-ats",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-resume-ats"
+      ],
+      "description": "Single skill: Write and optimise ATS-friendly resumes, CVs, cover letters and LinkedIn profiles tailored to a specific job description - keyword match scoring, impact bullets with numbers, fresher and experienced formats, India and international styles - and produce the final Word/PDF files.",
+      "category": "career",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-resume-ats"
     },
     {
       "name": "st-schema-engineering",
@@ -334,6 +470,54 @@
       },
       "license": "MIT",
       "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-technical-seo-audit"
+    },
+    {
+      "name": "st-technology-scout",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-technology-scout"
+      ],
+      "description": "Single skill: Find, compare and recommend the right technology for a need - software tools, SaaS, frameworks, libraries, APIs, AI models, hardware or platforms - using current sources, a weighted scorecard, open-source health checks, total cost in INR or USD, risks and a proof-of-concept plan, and produce a tech radar (adopt, trial, assess, hold).",
+      "category": "research",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-technology-scout"
+    },
+    {
+      "name": "st-video-creator",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-video-creator"
+      ],
+      "description": "Single skill: Create complete videos from just a title - script, storyboard, voiceover, visuals, animated text, coloured captions, music, branding and final MP4 with SRT captions, YouTube chapters and thumbnail - in 16 video types (explainer, YouTube Shorts/Reels, Hindi info video, top-N list, motivational, product promo, tutorial, news-style, quote, slideshow, data story, event invite, lesson, testimonial, announcement, presentation-to-video).",
+      "category": "media",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-video-creator"
+    },
+    {
+      "name": "st-word-document-builder",
+      "source": "./",
+      "skills": [
+        "./plugins/st-ai-toolkit/skills/st-word-document-builder"
+      ],
+      "description": "Single skill: Create advanced, professional Word (.docx) documents - reports, proposals, business plans, government representations, SOPs, manuals, research papers, resumes and letters - with cover page, table of contents, styled headings, tables, charts, callouts, headers/footers, page numbers and correct Hindi fonts.",
+      "category": "office",
+      "version": "0.1.0",
+      "author": {
+        "name": "Sachin Tonte",
+        "url": "https://www.sachintonte.in/about"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/tree/main/plugins/st-ai-toolkit/skills/st-word-document-builder"
     },
     {
       "name": "st-wordpress-engineering",

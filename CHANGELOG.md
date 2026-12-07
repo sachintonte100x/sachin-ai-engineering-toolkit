@@ -3,6 +3,13 @@
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+
+## [0.2.0] - 2026-12-07
+### Added
+- 11 advanced skills: st-research-deliverables, st-word-document-builder, st-pdf-report-builder, st-excel-model-builder, st-presentation-builder, st-video-creator, st-3d-website, st-technology-scout, st-resume-ats, st-job-search, st-interview-coach.
+- 12 new helper scripts: md_to_docx.py, preview_office.py, build_pdf_report.py, pdf_tools.py, build_xlsx.py, xlsx_audit.py, build_pptx.py, render_video.py, make_voiceover.py, glb_inspect.py, ats_match.py, repo_health.py; 3D starter page; job tracker template.
+- 3 agents: st-document-designer, st-media-producer, st-career-coach; 3 departments (office, career, media); registry now 154 capabilities.
+- requirements.txt; CI installs document libraries and ffmpeg; 16 new unit tests (40 total).
 ### Changed
 - README rewritten as a complete guide: purpose, installation, every skill, agent, script and safety rule, workflows, FAQ and troubleshooting.
 - Minimum Python is now 3.10 (3.9 is end-of-life and no longer available on GitHub's Ubuntu runners).

@@ -1,0 +1,65 @@
+{
+  "title": "5 AI tools for small business",
+  "format": "16:9",
+  "fps": 30,
+  "theme": {
+    "background": [
+      "0F172A",
+      "1E3A8A"
+    ],
+    "accent": "FBBF24",
+    "font": "Arial"
+  },
+  "brand": {
+    "top": "Your Name",
+    "footer": "For information only."
+  },
+  "scenes": [
+    {
+      "layout": "title",
+      "heading": "5 AI tools every small business should know",
+      "text": "In 60 seconds",
+      "narration": "Here are *five* AI tools every small business should know",
+      "duration": 4
+    },
+    {
+      "layout": "bullets",
+      "heading": "What you will learn",
+      "bullets": [
+        "Save time on content",
+        "Answer customers faster",
+        "Track your leads"
+      ],
+      "duration": 4,
+      "narration": "You will learn how to save time and win more customers"
+    },
+    {
+      "layout": "stat",
+      "stat": "63%",
+      "label": "of searches start on a phone",
+      "heading": "Mobile first",
+      "duration": 3,
+      "narration": "Most searches now start on a *phone*"
+    },
+    {
+      "layout": "list_item",
+      "number": 1,
+      "heading": "AI chat assistant",
+      "text": "Answers FAQs 24x7",
+      "duration": 3,
+      "narration": "Number one, an AI chat assistant"
+    },
+    {
+      "layout": "quote",
+      "text": "Technology should create local jobs",
+      "author": "Sachin Tonte",
+      "duration": 3
+    },
+    {
+      "layout": "end",
+      "heading": "Follow for more",
+      "text": "sachintonte.in",
+      "duration": 3
+    }
+  ]
+}

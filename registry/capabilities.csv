@@ -1,7 +1,7 @@
 id,department,title,purpose,skill,status
 RES-01,research,Deep Research,Research complex topics across sources,st-deep-research,implemented
 RES-02,research,Competitor Intelligence,Study competitor products and strategies,st-competitor-intelligence,planned
-RES-03,research,Technology Research,Evaluate new technologies and frameworks,st-deep-research,in-development
+RES-03,research,Technology Research,Find and evaluate technologies tools and frameworks,st-technology-scout,implemented
 RES-04,research,Market Research,Identify opportunities and market trends,st-market-research,planned
 RES-05,research,Fact Verification,Verify claims using reliable sources,st-deep-research,implemented
 RES-06,research,Research Report,Create evidence-based reports,st-deep-research,implemented
@@ -25,6 +25,7 @@ WEB-06,web,Next.js Development,Full-stack React applications,st-nextjs-engineeri
 WEB-07,web,Responsive UI,Mobile-first interfaces,st-responsive-ui,planned
 WEB-08,web,Accessibility Audit,WCAG-oriented accessibility checks,st-accessibility-audit,planned
 WEB-09,web,CMS Migration,"Sitecore, Optimizely, WordPress migrations",st-cms-migration,planned
+WEB-11,web,3D Website Development,Three.js / React Three Fiber / Spline 3D sites with performance budgets,st-3d-website,implemented
 WEB-10,web,Website Architecture,"Site structure, navigation and content architecture",st-website-architecture,planned
 SEO-01,seo,Technical SEO Audit,"Crawlability, indexability and technical errors",st-technical-seo-audit,implemented
 SEO-02,seo,On-Page SEO,"Titles, descriptions and page optimization",st-technical-seo-audit,implemented
@@ -130,3 +131,25 @@ DOC-04,docs,Learning Assistant,Explain complex topics,st-learning-assistant,plan
 DOC-05,docs,Training Material,Create courses and tutorials,st-training-material,planned
 DOC-06,docs,Knowledge Base,Organize reusable knowledge,st-knowledge-base,planned
 DOC-07,docs,Skill Builder,Create new st- skills from the hub template,st-skill-builder,implemented
+RES-09,research,Technology Radar,Adopt/trial/assess/hold radar for a company or product,st-technology-scout,implemented
+OFF-01,office,Research Deliverables Pack,One research project delivered as PDF + Word + Excel + PowerPoint + brief,st-research-deliverables,implemented
+OFF-02,office,Advanced PDF Reports,Designed PDF reports with TOC bookmarks charts and tables,st-pdf-report-builder,implemented
+OFF-03,office,PDF Toolkit,Merge split rotate watermark number protect compress extract,st-pdf-report-builder,implemented
+OFF-04,office,Advanced Word Documents,Reports proposals SOPs representations with TOC and Hindi support,st-word-document-builder,implemented
+OFF-05,office,Excel Models & Dashboards,Formula-driven models dashboards trackers with audit,st-excel-model-builder,implemented
+OFF-06,office,PowerPoint Presentations,Story-driven decks with native charts and speaker notes,st-presentation-builder,implemented
+OFF-07,office,Spreadsheet Audit,Find formula errors hard-coded numbers and broken links,st-excel-model-builder,implemented
+OFF-08,office,Document Translation & Bilingual Docs,English-Hindi document versions,st-word-document-builder,in-development
+CAR-01,career,ATS Resume & Cover Letter,Tailored ATS-friendly resumes and cover letters,st-resume-ats,implemented
+CAR-02,career,LinkedIn Profile Optimisation,Headline about and experience optimisation,st-resume-ats,in-development
+CAR-03,career,Job Search & Tracking,Find verify score and track jobs internships freelance and government vacancies,st-job-search,implemented
+CAR-04,career,Interview Preparation,Research question maps STAR stories and mock interviews,st-interview-coach,implemented
+CAR-05,career,Salary Research & Negotiation,Market ranges and negotiation scripts,st-job-search,in-development
+CAR-06,career,Career Roadmap & Upskilling,Skill-gap analysis and learning plans,st-career-roadmap,planned
+MED-01,media,Title-to-Video Creation,Complete video from a title: script storyboard voice render,st-video-creator,implemented
+MED-02,media,Shorts & Reels,Vertical short-form videos with captions,st-video-creator,implemented
+MED-03,media,Hindi Voiceover Videos,Hindi videos with Devanagari captions and voice,st-video-creator,implemented
+MED-04,media,Video Scripts & Storyboards,Hooks scripts and scene plans for 16 video types,st-video-creator,implemented
+MED-05,media,Captions Chapters & Thumbnails,SRT captions YouTube chapters and thumbnails,st-video-creator,implemented
+MED-06,media,Social Creatives & Thumbnail Design,Designed thumbnails posters and carousels,st-social-creatives,planned
+MED-07,media,Podcast & Audio Production,Audio cleanup audiograms and podcast episodes,st-video-creator,in-development

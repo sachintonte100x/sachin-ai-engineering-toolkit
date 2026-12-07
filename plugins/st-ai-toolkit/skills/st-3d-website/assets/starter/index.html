@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name — 3D Portfolio</title>
+  <meta name="description" content="Replace with a 150-character description of you or your business.">
+  <!-- st-3d-website starter: real HTML content for SEO/accessibility, WebGL scene as progressive enhancement. -->
+  <style>
+    :root { --bg:#060B19; --text:#E8EEF9; --muted:#9FB0CC; --accent:#FBBF24; }
+    * { box-sizing:border-box; }
+    html,body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Nirmala UI",sans-serif; }
+    #scene { position:fixed; inset:0; width:100%; height:100%; display:block; z-index:0;
+             background: radial-gradient(1200px 600px at 70% 30%, #1E3A8A55, transparent), var(--bg); }
+    main { position:relative; z-index:1; }
+    section { min-height:100vh; display:flex; flex-direction:column; justify-content:center; padding:8vh 8vw; max-width:900px; }
+    h1 { font-size:clamp(2.4rem,6vw,5rem); line-height:1.05; margin:0 0 1rem; }
+    h2 { font-size:clamp(1.8rem,4vw,3rem); margin:0 0 1rem; }
+    p  { font-size:clamp(1rem,1.6vw,1.25rem); color:var(--muted); line-height:1.6; max-width:60ch; }
+    .accent { color:var(--accent); }
+    .btn { display:inline-block; margin-top:1.5rem; padding:.9rem 1.4rem; border-radius:999px; background:var(--accent);
+           color:#111; font-weight:700; text-decoration:none; }
+    .btn:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+    .skip { position:absolute; left:-999px; } .skip:focus { left:1rem; top:1rem; z-index:9; background:#fff; color:#000; padding:.5rem; }
+    #loader { position:fixed; inset:auto 1rem 1rem auto; z-index:2; color:var(--muted); font-size:.85rem; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="loader" role="status">Loading 3D…</div>
+  <main id="content">
+    <section id="hero">
+      <h1>Building <span class="accent">technology</span><br>from small cities</h1>
+      <p>Websites, AI and digital solutions. Replace this text with your real introduction — search engines and screen readers read this HTML, not the 3D scene.</p>
+      <a class="btn" href="#contact">Work with me</a>
+    </section>
+    <section id="about"><h2>About</h2><p>Your story, skills and mission.</p></section>
+    <section id="work"><h2>Work</h2><p>Projects with results and links.</p></section>
+    <section id="contact"><h2>Contact</h2><p>email@example.com · +91 00000 00000</p></section>
+  </main>
+
+  <script type="importmap">
+  { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+  } }
+  </script>
+  <script type="module">
+    import * as THREE from 'three';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+
+    const CONFIG = {
+      model: null,                  // e.g. 'models/hero.glb' (optimise with gltf-transform first)
+      accent: 0xfbbf24,
+      particles: 1200,
+      maxPixelRatio: 2,
+    };
+    const loaderEl = document.getElementById('loader');
+    const canvas = document.getElementById('scene');
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // 1. Feature check (three.js r163+ needs WebGL2). Test on a scratch canvas; the page stays usable without it.
+    const hasWebGL2 = !!document.createElement('canvas').getContext('webgl2');
+    if (!hasWebGL2) { loaderEl.textContent = ''; throw new Error('WebGL2 not available: showing static background'); }
+
+    // 2. Renderer, camera, scene
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    renderer.setPixelRatio(Math.min(devicePixelRatio, CONFIG.maxPixelRatio));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 100);
+    camera.position.set(0, 0, 6);
+
+    scene.add(new THREE.AmbientLight(0xffffff, 0.35));
+    const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(3, 4, 5); scene.add(key);
+    const rim = new THREE.PointLight(CONFIG.accent, 30, 20); rim.position.set(-3, -1, 2); scene.add(rim);
+
+    // 3. Hero object: procedural (no download) or a GLB model
+    const hero = new THREE.Group(); scene.add(hero);
+    const mat = new THREE.MeshPhysicalMaterial({ color: 0x3b82f6, metalness: 0.3, roughness: 0.15, clearcoat: 1, flatShading: true });
+    const core = new THREE.Mesh(new THREE.IcosahedronGeometry(1.3, 1), mat);
+    const wire = new THREE.Mesh(new THREE.IcosahedronGeometry(1.75, 1),
+      new THREE.MeshBasicMaterial({ color: CONFIG.accent, wireframe: true, transparent: true, opacity: 0.25 }));
+    hero.add(core, wire);
+    hero.position.x = innerWidth > 900 ? 1.8 : 0;
+
+    if (CONFIG.model) {
+      const draco = new DRACOLoader().setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
+      new GLTFLoader().setDRACOLoader(draco).load(CONFIG.model, (gltf) => {
+        hero.clear(); hero.add(gltf.scene); loaderEl.textContent = '';
+      }, (e) => { if (e.total) loaderEl.textContent = `Loading 3D… ${Math.round(e.loaded / e.total * 100)}%`; },
+         () => { loaderEl.textContent = ''; });
+    } else { loaderEl.textContent = ''; }
+
+    // 4. Particles
+    const pGeo = new THREE.BufferGeometry();
+    const pos = new Float32Array(CONFIG.particles * 3);
+    for (let i = 0; i < pos.length; i++) pos[i] = (Math.random() - 0.5) * 20;
+    pGeo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const stars = new THREE.Points(pGeo, new THREE.PointsMaterial({ size: 0.025, color: 0xffffff, transparent: true, opacity: 0.6 }));
+    scene.add(stars);
+
+    // 5. Interaction: pointer parallax + scroll progress
+    let mx = 0, my = 0, scrollP = 0;
+    addEventListener('pointermove', (e) => { mx = e.clientX / innerWidth - 0.5; my = e.clientY / innerHeight - 0.5; }, { passive: true });
+    addEventListener('scroll', () => { scrollP = scrollY / Math.max(document.body.scrollHeight - innerHeight, 1); }, { passive: true });
+
+    // 6. Resize
+    function resize() {
+      const w = innerWidth, h = innerHeight;
+      renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+      hero.position.x = w > 900 ? 1.8 : 0; hero.scale.setScalar(w > 900 ? 1 : 0.75);
+    }
+    addEventListener('resize', resize); resize();
+
+    // 7. Render loop that pauses when the tab is hidden; static frame when reduced motion is requested
+    const clock = new THREE.Clock(); let running = true;
+    document.addEventListener('visibilitychange', () => { running = !document.hidden; if (running) { clock.getDelta(); tick(); } });
+    function tick() {
+      if (!running) return;
+      const t = clock.getElapsedTime();
+      if (!reduceMotion) {
+        hero.rotation.y = t * 0.25 + mx * 0.6 + scrollP * Math.PI * 2;
+        hero.rotation.x = my * 0.4 + Math.sin(t * 0.5) * 0.1;
+        wire.rotation.y = -t * 0.15;
+        stars.rotation.y = t * 0.01 + scrollP * 0.5;
+        camera.position.y = -scrollP * 2;
+      }
+      renderer.render(scene, camera);
+      if (!reduceMotion) requestAnimationFrame(tick);
+    }
+    tick();
+  </script>
+</body>
+</html>

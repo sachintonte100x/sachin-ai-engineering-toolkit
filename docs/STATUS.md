@@ -6,23 +6,24 @@ Status meanings: **planned** (on the roadmap) · **in-development** (partly cove
 
 | Status | Capabilities |
 |---|---|
-| implemented | 31 |
-| in-development | 23 |
-| planned | 77 |
-| **total** | **131** |
+| implemented | 49 |
+| in-development | 26 |
+| planned | 79 |
+| **total** | **154** |
 
-## 1. Research & Intelligence  (4/8 implemented · lead agent: `st-research-analyst`)
+## 1. Research & Intelligence  (6/9 implemented · lead agent: `st-research-analyst`)
 
 | ID | Capability | Skill | Status |
 |---|---|---|---|
 | RES-01 | Deep Research | `st-deep-research` | implemented |
 | RES-02 | Competitor Intelligence | `st-competitor-intelligence` | planned |
-| RES-03 | Technology Research | `st-deep-research` | in-development |
+| RES-03 | Technology Research | `st-technology-scout` | implemented |
 | RES-04 | Market Research | `st-market-research` | planned |
 | RES-05 | Fact Verification | `st-deep-research` | implemented |
 | RES-06 | Research Report | `st-deep-research` | implemented |
 | RES-07 | Innovation Research | `st-innovation-research` | planned |
 | RES-08 | Research Citation | `st-deep-research` | implemented |
+| RES-09 | Technology Radar | `st-technology-scout` | implemented |
 
 ## 2. Software Engineering  (4/9 implemented · lead agent: `st-software-architect`)
 
@@ -38,7 +39,7 @@ Status meanings: **planned** (on the roadmap) · **in-development** (partly cove
 | DEV-08 | Legacy Modernization | `st-legacy-modernization` | planned |
 | DEV-09 | Performance Engineering | `st-performance-engineering` | planned |
 
-## 3. Website Development  (1/10 implemented · lead agent: `st-wordpress-engineer`)
+## 3. Website Development  (2/11 implemented · lead agent: `st-wordpress-engineer`)
 
 | ID | Capability | Skill | Status |
 |---|---|---|---|
@@ -51,6 +52,7 @@ Status meanings: **planned** (on the roadmap) · **in-development** (partly cove
 | WEB-07 | Responsive UI | `st-responsive-ui` | planned |
 | WEB-08 | Accessibility Audit | `st-accessibility-audit` | planned |
 | WEB-09 | CMS Migration | `st-cms-migration` | planned |
+| WEB-11 | 3D Website Development | `st-3d-website` | implemented |
 | WEB-10 | Website Architecture | `st-website-architecture` | planned |
 
 ## 4. SEO, AEO & GEO Intelligence  (6/12 implemented · lead agent: `st-seo-analyst`)
@@ -216,3 +218,39 @@ Status meanings: **planned** (on the roadmap) · **in-development** (partly cove
 | DOC-05 | Training Material | `st-training-material` | planned |
 | DOC-06 | Knowledge Base | `st-knowledge-base` | planned |
 | DOC-07 | Skill Builder | `st-skill-builder` | implemented |
+
+## 16. Documents & Office Deliverables  (7/8 implemented · lead agent: `st-document-designer`)
+
+| ID | Capability | Skill | Status |
+|---|---|---|---|
+| OFF-01 | Research Deliverables Pack | `st-research-deliverables` | implemented |
+| OFF-02 | Advanced PDF Reports | `st-pdf-report-builder` | implemented |
+| OFF-03 | PDF Toolkit | `st-pdf-report-builder` | implemented |
+| OFF-04 | Advanced Word Documents | `st-word-document-builder` | implemented |
+| OFF-05 | Excel Models & Dashboards | `st-excel-model-builder` | implemented |
+| OFF-06 | PowerPoint Presentations | `st-presentation-builder` | implemented |
+| OFF-07 | Spreadsheet Audit | `st-excel-model-builder` | implemented |
+| OFF-08 | Document Translation & Bilingual Docs | `st-word-document-builder` | in-development |
+
+## 17. Career & Jobs  (3/6 implemented · lead agent: `st-career-coach`)
+
+| ID | Capability | Skill | Status |
+|---|---|---|---|
+| CAR-01 | ATS Resume & Cover Letter | `st-resume-ats` | implemented |
+| CAR-02 | LinkedIn Profile Optimisation | `st-resume-ats` | in-development |
+| CAR-03 | Job Search & Tracking | `st-job-search` | implemented |
+| CAR-04 | Interview Preparation | `st-interview-coach` | implemented |
+| CAR-05 | Salary Research & Negotiation | `st-job-search` | in-development |
+| CAR-06 | Career Roadmap & Upskilling | `st-career-roadmap` | planned |
+
+## 18. Video & Media  (5/7 implemented · lead agent: `st-media-producer`)
+
+| ID | Capability | Skill | Status |
+|---|---|---|---|
+| MED-01 | Title-to-Video Creation | `st-video-creator` | implemented |
+| MED-02 | Shorts & Reels | `st-video-creator` | implemented |
+| MED-03 | Hindi Voiceover Videos | `st-video-creator` | implemented |
+| MED-04 | Video Scripts & Storyboards | `st-video-creator` | implemented |
+| MED-05 | Captions Chapters & Thumbnails | `st-video-creator` | implemented |
+| MED-06 | Social Creatives & Thumbnail Design | `st-social-creatives` | planned |
+| MED-07 | Podcast & Audio Production | `st-video-creator` | in-development |

@@ -1,0 +1,195 @@
+{
+  "title": "Digital Growth Plan 2027",
+  "footer": "Your Name | yoursite.com",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Digital Growth Plan 2027",
+      "subtitle": "Websites, SEO and AI for small businesses",
+      "presenter": "Sachin Tonte",
+      "date": "Dec 2026",
+      "notes": "Welcome"
+    },
+    {
+      "type": "agenda",
+      "items": [
+        "Why digital now",
+        "Market numbers",
+        "Plan",
+        "Timeline"
+      ]
+    },
+    {
+      "type": "section",
+      "number": 1,
+      "title": "Why digital now",
+      "subtitle": "What changed for customers"
+    },
+    {
+      "type": "bullets",
+      "title": "Customers search before they buy",
+      "kicker": "Insight",
+      "bullets": [
+        "Most first visits happen on mobile",
+        [
+          "Speed matters"
+        ],
+        "Reviews and maps drive calls",
+        "AI answers are a new front door"
+      ]
+    },
+    {
+      "type": "stats",
+      "title": "Market at a glance",
+      "stats": [
+        {
+          "value": "27,600",
+          "label": "small businesses in target cities"
+        },
+        {
+          "value": "38%",
+          "label": "have a website"
+        },
+        {
+          "value": "₹30k",
+          "label": "typical monthly web budget"
+        }
+      ],
+      "caption": "Illustrative numbers for the demo"
+    },
+    {
+      "type": "chart",
+      "title": "Leads per month after launch",
+      "takeaway": "Leads tripled within six months of SEO and tracking fixes.",
+      "chart": {
+        "kind": "column",
+        "categories": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "series": [
+          {
+            "name": "Leads",
+            "values": [
+              12,
+              15,
+              22,
+              28,
+              33,
+              39
+            ]
+          }
+        ],
+        "number_format": "0",
+        "source": "Demo data"
+      }
+    },
+    {
+      "type": "chart",
+      "title": "Budget split",
+      "chart": {
+        "kind": "doughnut",
+        "categories": [
+          "Build",
+          "SEO",
+          "Ads",
+          "Care"
+        ],
+        "series": [
+          {
+            "name": "Share",
+            "values": [
+              40,
+              25,
+              20,
+              15
+            ]
+          }
+        ],
+        "number_format": "0\"%\""
+      }
+    },
+    {
+      "type": "two_column",
+      "title": "Options",
+      "left": {
+        "heading": "In-house team",
+        "bullets": [
+          "Full control",
+          "High fixed cost"
+        ]
+      },
+      "right": {
+        "heading": "Outsourced web team",
+        "bullets": [
+          "Flexible monthly plan",
+          "Senior skills on demand"
+        ]
+      }
+    },
+    {
+      "type": "table",
+      "title": "Plan comparison",
+      "rows": [
+        [
+          "Plan",
+          "Monthly",
+          "Includes"
+        ],
+        [
+          "Starter",
+          "₹10,000",
+          "Care + updates"
+        ],
+        [
+          "Growth",
+          "₹30,000",
+          "SEO + GA4 + content"
+        ],
+        [
+          "Scale",
+          "₹1,00,000",
+          "Full web team"
+        ]
+      ]
+    },
+    {
+      "type": "timeline",
+      "title": "Roadmap",
+      "steps": [
+        {
+          "when": "Month 1",
+          "title": "Audit"
+        },
+        {
+          "when": "Month 2",
+          "title": "Rebuild"
+        },
+        {
+          "when": "Month 3",
+          "title": "Tracking"
+        },
+        {
+          "when": "Month 6",
+          "title": "Scale",
+          "detail": "Content + ads"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "quote": "Technology should create local jobs, not just apps.",
+      "author": "Sachin Tonte"
+    },
+    {
+      "type": "closing",
+      "title": "Thank you",
+      "subtitle": "Questions?",
+      "contact": "sachintonte.in"
+    }
+  ]
+}

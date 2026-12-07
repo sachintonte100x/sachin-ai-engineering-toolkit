@@ -1,0 +1,147 @@
+{
+  "properties": {
+    "title": "Agency revenue model",
+    "creator": "Sachin Tonte"
+  },
+  "named_ranges": {
+    "GST": "Assumptions!$B$3",
+    "Growth": "Assumptions!$B$4"
+  },
+  "sheets": [
+    {
+      "name": "Assumptions",
+      "columns": {
+        "A": 32,
+        "B": 14
+      },
+      "gridlines": false,
+      "cells": [
+        {
+          "ref": "A1",
+          "value": "Assumptions",
+          "style": "title"
+        },
+        {
+          "ref": "A2",
+          "value": "Blue cells are inputs you can change",
+          "style": "note"
+        },
+        {
+          "ref": "A3",
+          "value": "GST rate"
+        },
+        {
+          "ref": "B3",
+          "value": 0.18,
+          "format": "0%",
+          "style": "input"
+        },
+        {
+          "ref": "A4",
+          "value": "Monthly client growth"
+        },
+        {
+          "ref": "B4",
+          "value": 0.08,
+          "format": "0.0%",
+          "style": "input"
+        },
+        {
+          "ref": "A5",
+          "value": "Average retainer"
+        },
+        {
+          "ref": "B5",
+          "value": 30000,
+          "format": "₹#,##0",
+          "style": "input"
+        }
+      ]
+    },
+    {
+      "name": "Forecast",
+      "freeze": "A2",
+      "table": {
+        "name": "Forecast",
+        "ref": "A1",
+        "headers": [
+          "Month",
+          "Clients",
+          "Retainer",
+          "Revenue",
+          "Revenue incl GST"
+        ],
+        "rows": [
+          [
+            "Jan",
+            5,
+            "=Assumptions!$B$5",
+            "=B{r}*C{r}",
+            "=D{r}*(1+GST)"
+          ],
+          [
+            "Feb",
+            "=ROUND(B2*(1+Growth),0)",
+            "=Assumptions!$B$5",
+            "=B{r}*C{r}",
+            "=D{r}*(1+GST)"
+          ],
+          [
+            "Mar",
+            "=ROUND(B3*(1+Growth),0)",
+            "=Assumptions!$B$5",
+            "=B{r}*C{r}",
+            "=D{r}*(1+GST)"
+          ],
+          [
+            "Apr",
+            "=ROUND(B4*(1+Growth),0)",
+            "=Assumptions!$B$5",
+            "=B{r}*C{r}",
+            "=D{r}*(1+GST)"
+          ],
+          [
+            "May",
+            "=ROUND(B5*(1+Growth),0)",
+            "=Assumptions!$B$5",
+            "=B{r}*C{r}",
+            "=D{r}*(1+GST)"
+          ]
+        ],
+        "formats": {
+          "Retainer": "₹#,##0",
+          "Revenue": "₹#,##0",
+          "Revenue incl GST": "₹#,##0"
+        },
+        "totals": {
+          "Revenue": "sum",
+          "Revenue incl GST": "sum"
+        }
+      },
+      "conditional": [
+        {
+          "range": "D2:D6",
+          "type": "data_bar"
+        }
+      ],
+      "validation": [
+        {
+          "range": "B2",
+          "type": "whole",
+          "operator": "greaterThanOrEqual",
+          "formula1": "0"
+        }
+      ],
+      "charts": [
+        {
+          "type": "column",
+          "title": "Revenue by month",
+          "anchor": "H2",
+          "categories": "A2:A6",
+          "data": "D1:D6",
+          "y_title": "₹"
+        }
+      ]
+    }
+  ]
+}

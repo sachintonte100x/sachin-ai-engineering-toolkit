@@ -27,9 +27,9 @@ flowchart TD
     V --> R
 ```
 
-## Why 21 skills and 12 agents (not 120 and 120)
+## Why 32 skills and 15 agents (not 150 and 150)
 - Each skill costs context only when loaded, but overlapping skills compete to trigger and confuse routing. Related capabilities are grouped (e.g. `st-ai-app-engineering` covers LLM apps, RAG, prompts and evals) until real usage shows a split is needed.
-- Agents exist for *separation of context and permissions*, not one per skill. Twelve roles cover 15 departments.
+- Agents exist for *separation of context and permissions*, not one per skill. Fifteen roles cover 18 departments.
 
 ## Marketplace structure
 `.claude-plugin/marketplace.json` lists:
@@ -61,4 +61,6 @@ Required sections are enforced by `tools/validate.py`.
 - **ADR-001 Python standard library for scripts and hooks** — zero install friction on Windows/Linux/macOS; trade-off: simpler HTML parsing than a full crawler.
 - **ADR-002 Plugin in a subfolder, marketplace at root** — lets the root hold contributor files (README, CLAUDE.md, tests) that must not ship inside the plugin.
 - **ADR-003 CSV registry** — readable in Excel/Sheets by non-developers, diff-friendly in git.
+- **ADR-005 Document scripts use mainstream libraries** (python-docx, python-pptx, openpyxl, reportlab, pypdf) listed in `requirements.txt`; tests skip cleanly when they are missing.
+- **ADR-006 Video text via ASS subtitles** rendered by libass inside ffmpeg, because it shapes Devanagari correctly and animates cheaply; backgrounds are rendered per scene and concatenated.
 - **ADR-004 Hook fails open** — a buggy guard must never stop normal work; Claude Code's own permission system remains the primary control.
