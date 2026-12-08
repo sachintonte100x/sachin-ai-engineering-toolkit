@@ -3,6 +3,8 @@
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+### Added
+- README: slash command cheat sheet for all 32 skills, single-skill install commands and Claude Code plugin commands.
 ### Fixed
 - pdf_tools.py rotate/watermark/number work with pypdf 7 (pages are edited after cloning into the writer).
 

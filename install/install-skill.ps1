@@ -34,4 +34,4 @@ foreach ($name in $Skills) {
     Copy-Item -Recurse $from $to
     Write-Host "Installed $name -> $to"
 }
-Write-Host "Done. Restart Claude Code (or run /skills) to see the skills."
+Write-Host "Done. Restart Claude Code, then type /st- to see the skills."

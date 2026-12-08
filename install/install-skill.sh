@@ -39,4 +39,4 @@ for name in "$@"; do
   cp -R "$SRC/$name" "$DEST/$name"
   echo "Installed $name -> $DEST/$name"
 done
-echo "Done. Restart Claude Code (or run /skills) to see the skills."
+echo "Done. Restart Claude Code, then type /st- to see the skills."

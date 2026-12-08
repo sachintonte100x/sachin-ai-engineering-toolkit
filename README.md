@@ -19,7 +19,7 @@ Built by **[Sachin Tonte](https://www.sachintonte.in/about)** · Technology & AI
 4. [Requirements and costs](#4-requirements-and-costs)
 5. [Installation (4 ways)](#5-installation)
 6. [Quick start: your first 5 minutes](#6-quick-start)
-7. [How to use it: 3 ways to call a skill](#7-how-to-use-it)
+7. [How to use it: 3 ways to call a skill + full slash-command cheat sheet](#7-how-to-use-it)
 8. [All 32 skills: purpose, when to use, example, output](#8-all-32-skills)
 9. [All 15 agents: purpose and when to use](#9-all-15-agents)
 10. [Helper scripts](#10-helper-scripts)
@@ -117,7 +117,7 @@ Everything: 32 skills, 15 agents and the safety guard. Inside Claude Code type:
 /plugin marketplace add sachintonte100x/sachin-ai-engineering-toolkit
 /plugin install st-ai-toolkit@sachin-ai-engineering-toolkit
 ```
-Restart Claude Code if it asks. Check with `/plugin`: **st-ai-toolkit** should show as enabled.
+Restart Claude Code if it asks. Check with `/plugin`: **st-ai-toolkit** should show as enabled. All commands: see the [slash command cheat sheet](#slash-command-cheat-sheet-all-32-skills).
 
 ### Way 2: Only the skills you want
 Every skill is also published as its own small plugin with the same name:
@@ -193,6 +193,156 @@ You can use a skill in three ways:
 | **Ask for an agent** | "Use the **st-security-analyst** agent to review wp-content/plugins/my-plugin" | Focused jobs; several agents can work in parallel |
 
 For big, multi-part jobs, start with the orchestrator: *"Plan and build … use st-orchestrator."*
+
+
+### Slash command cheat sheet (all 32 skills)
+
+Type the command, then your request on the same line. Example: `/st-ai-toolkit:st-video-creator Make a 60-second Reel on UPI safety`.
+
+- **Whole toolkit installed** (Way 1): use the command in the first column.
+- **Single skill installed** (Way 2): the command is `/<skill>:<skill>`, e.g. `/st-video-creator:st-video-creator`.
+- **Copied into `~/.claude/skills`** (Way 3): just `/<skill>`, e.g. `/st-video-creator`.
+- Type `/st-` in Claude Code to see the list with autocomplete. You never *have* to type a command: describing the task in plain words loads the right skill automatically.
+
+**🧭 Orchestration**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-orchestrator` | Plan and run a big multi-part job | Build a WordPress site for a coaching institute with SEO, GA4 and tests |
+
+**🔎 Research & technology**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-deep-research` | Sourced, verified research | Compare WhatsApp Business API providers in India with pricing |
+| `/st-ai-toolkit:st-technology-scout` | Choose the right tool/technology | Best CRM for a 10-person agency, budget ₹5,000/month |
+
+**🛠️ Software engineering**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-software-architecture` | Architecture and technical plan | Design a Digital City platform for 20,000 users |
+| `/st-ai-toolkit:st-php-engineering` | Modern, secure PHP | Upgrade this mysql_query script to PHP 8 with PDO |
+| `/st-ai-toolkit:st-python-engineering` | Python scripts and services | Script to check which client sites are down |
+| `/st-ai-toolkit:st-code-review` | Find real bugs before release | Review wp-content/plugins/my-plugin |
+
+**🌐 Websites**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-wordpress-engineering` | WordPress themes, plugins, maintenance | Plugin for a Courses post type with fees |
+| `/st-ai-toolkit:st-3d-website` | 3D / WebGL websites | 3D portfolio site that loads fast on Android |
+
+**📈 SEO, AEO & GEO**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-technical-seo-audit` | Technical and on-page SEO audit | Audit https://example.com and give top 3 fixes |
+| `/st-ai-toolkit:st-aeo-geo` | Visibility in ChatGPT / AI Overviews | How visible are we in ChatGPT for 'web designer Bhopal'? |
+| `/st-ai-toolkit:st-schema-engineering` | Structured data (JSON-LD) | Add LocalBusiness schema without duplicating Yoast |
+| `/st-ai-toolkit:st-core-web-vitals` | Speed: LCP, INP, CLS | Mobile PageSpeed is 35, find the causes |
+
+**🤖 AI & marketing technology**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-ai-app-engineering` | Chatbots, RAG, AI features with evals | Chatbot answering from our PDFs in Hindi and English |
+| `/st-ai-toolkit:st-ga4-gtm-engineering` | GA4 + GTM tracking | Track form, WhatsApp and phone-click leads |
+
+**✅ Quality & 🔐 security**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-qa-automation` | Automated tests (Playwright etc.) | Tests for the contact form on staging |
+| `/st-ai-toolkit:st-bug-investigation` | Root-cause debugging | Site shows 'critical error' after plugin update |
+| `/st-ai-toolkit:st-wordpress-security` | WordPress/PHP security audit | Security audit before client handover |
+| `/st-ai-toolkit:st-secret-detection` | Find leaked passwords/API keys | Scan this repo before I make it public |
+
+**📄 Documents (Word, PDF, Excel, PowerPoint)**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-research-deliverables` | Research pack in every format | Research EV charging in MP: PDF, Word, Excel and 12 slides |
+| `/st-ai-toolkit:st-word-document-builder` | Professional Word documents | Representation letter to the Collector as a Word file |
+| `/st-ai-toolkit:st-pdf-report-builder` | PDF reports + merge/split/protect | Designed PDF of our audit; merge with brief.pdf |
+| `/st-ai-toolkit:st-excel-model-builder` | Excel models, trackers, dashboards | 12-month revenue model with GST and break-even |
+| `/st-ai-toolkit:st-presentation-builder` | PowerPoint decks | 10-slide pitch deck with speaker notes |
+
+**🎬 Video & ✍️ content**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-video-creator` | Video from just a title | Make a video: 5 AI tools every small business should know |
+| `/st-ai-toolkit:st-blog-writer` | Researched English articles | 1,500-word post: website cost in India |
+| `/st-ai-toolkit:st-hindi-content-writer` | Natural Hindi content and scripts | छात्रों के लिए 'AI से करियर' पर हिंदी लेख |
+
+**💼 Career**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-resume-ats` | ATS resume, cover letter, LinkedIn | Improve my resume for this job description |
+| `/st-ai-toolkit:st-job-search` | Verified job search + tracker | Web developer jobs in Bhopal posted this week |
+| `/st-ai-toolkit:st-interview-coach` | Interview prep and mock interviews | Mock HR interview for Monday |
+
+**📚 Documentation & toolkit**
+
+| Command | What it does | Example request |
+|---|---|---|
+| `/st-ai-toolkit:st-technical-documentation` | READMEs, guides, handovers | README and client handover for this project |
+| `/st-ai-toolkit:st-skill-builder` | Create new st- skills | Add st-n8n-automation from the roadmap |
+
+### Install a single skill (one command each)
+
+```
+/plugin install st-3d-website@sachin-ai-engineering-toolkit
+/plugin install st-aeo-geo@sachin-ai-engineering-toolkit
+/plugin install st-ai-app-engineering@sachin-ai-engineering-toolkit
+/plugin install st-blog-writer@sachin-ai-engineering-toolkit
+/plugin install st-bug-investigation@sachin-ai-engineering-toolkit
+/plugin install st-code-review@sachin-ai-engineering-toolkit
+/plugin install st-core-web-vitals@sachin-ai-engineering-toolkit
+/plugin install st-deep-research@sachin-ai-engineering-toolkit
+/plugin install st-excel-model-builder@sachin-ai-engineering-toolkit
+/plugin install st-ga4-gtm-engineering@sachin-ai-engineering-toolkit
+/plugin install st-hindi-content-writer@sachin-ai-engineering-toolkit
+/plugin install st-interview-coach@sachin-ai-engineering-toolkit
+/plugin install st-job-search@sachin-ai-engineering-toolkit
+/plugin install st-orchestrator@sachin-ai-engineering-toolkit
+/plugin install st-pdf-report-builder@sachin-ai-engineering-toolkit
+/plugin install st-php-engineering@sachin-ai-engineering-toolkit
+/plugin install st-presentation-builder@sachin-ai-engineering-toolkit
+/plugin install st-python-engineering@sachin-ai-engineering-toolkit
+/plugin install st-qa-automation@sachin-ai-engineering-toolkit
+/plugin install st-research-deliverables@sachin-ai-engineering-toolkit
+/plugin install st-resume-ats@sachin-ai-engineering-toolkit
+/plugin install st-schema-engineering@sachin-ai-engineering-toolkit
+/plugin install st-secret-detection@sachin-ai-engineering-toolkit
+/plugin install st-skill-builder@sachin-ai-engineering-toolkit
+/plugin install st-software-architecture@sachin-ai-engineering-toolkit
+/plugin install st-technical-documentation@sachin-ai-engineering-toolkit
+/plugin install st-technical-seo-audit@sachin-ai-engineering-toolkit
+/plugin install st-technology-scout@sachin-ai-engineering-toolkit
+/plugin install st-video-creator@sachin-ai-engineering-toolkit
+/plugin install st-word-document-builder@sachin-ai-engineering-toolkit
+/plugin install st-wordpress-engineering@sachin-ai-engineering-toolkit
+/plugin install st-wordpress-security@sachin-ai-engineering-toolkit
+```
+
+### Agents
+
+Agents are not slash commands; ask for them by name in your message, e.g. `Use the st-media-producer agent to make a Reel from this script`. With the whole toolkit installed their full names are `st-ai-toolkit:<agent>`; `/agents` shows the agents Claude Code has loaded.
+
+### Useful Claude Code commands
+
+| Command | Use |
+|---|---|
+| `/plugin` | Open the plugin manager: installed plugins, marketplaces, errors |
+| `/plugin marketplace add sachintonte100x/sachin-ai-engineering-toolkit` | Add this toolkit's marketplace (once) |
+| `/plugin install st-ai-toolkit@sachin-ai-engineering-toolkit` | Install everything |
+| `/plugin marketplace update sachin-ai-engineering-toolkit` | Get the latest version of the toolkit |
+| `/plugin uninstall st-ai-toolkit@sachin-ai-engineering-toolkit` | Remove the toolkit |
+| `/agents` | See and manage subagents |
+| `/help` | All Claude Code commands |
 
 ---
 

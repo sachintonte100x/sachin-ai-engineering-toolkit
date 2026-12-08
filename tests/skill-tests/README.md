@@ -4,7 +4,7 @@ Each `st-<name>.md` file lists prompts that **should** trigger the skill, prompt
 
 ## How to run a scenario
 1. Install the toolkit (see `docs/INSTALL.md`) and open Claude Code in a scratch project.
-2. Paste a trigger prompt. Confirm the skill loads (Claude says it is using it, or check with `/skills`).
+2. Paste a trigger prompt. Confirm the skill loads (Claude says it is using it, or call it directly with its slash command).
 3. Check every "Expected behaviour" item. Note pass/fail.
 4. Paste a non-trigger prompt and confirm the skill does **not** load.
 5. Record the result in the table at the bottom of the scenario file (date, Claude Code version, model, pass/fail, notes).
