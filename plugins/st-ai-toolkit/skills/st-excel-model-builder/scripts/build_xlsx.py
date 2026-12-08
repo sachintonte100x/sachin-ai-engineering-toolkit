@@ -130,9 +130,8 @@ def write_table(ws, t: dict):
     tab = Table(displayName=name, ref=ref)
     tab.tableStyleInfo = TableStyleInfo(name=t.get("style", "TableStyleMedium2"), showRowStripes=True)
     ws.add_table(tab)
-    # header cells keep table styling; remove our fill so the table style shows
-    for j in range(len(headers)):
-        ws.cell(row=row0, column=c0 + j).fill = PatternFill()
+    # header cells keep an explicit dark fill + white text so they read correctly in Excel,
+    # LibreOffice and Google Sheets alike (not every app renders Excel table styles)
     totals = t.get("totals", {})
     if totals:
         tr = last_row + 1

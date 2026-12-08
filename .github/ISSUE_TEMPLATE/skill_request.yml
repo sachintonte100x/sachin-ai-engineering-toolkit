@@ -1,0 +1,40 @@
+name: Skill idea or improvement
+description: Suggest a new st- skill or a better way for an existing one to work
+title: "[Skill] "
+labels: ["enhancement", "skill"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Skill name
+      description: New skills start with st- (check registry/capabilities.csv for a planned one)
+      placeholder: st-n8n-automation
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What job should it do, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: prompts
+    attributes:
+      label: 3 example requests that should trigger it
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: How does an expert do this today? (steps, tools, checks)
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can write or test this skill
+        - label: I can share real-world examples

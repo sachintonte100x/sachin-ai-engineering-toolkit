@@ -3,10 +3,18 @@
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+
+## [0.2.1] - 2026-12-08
 ### Added
 - README: slash command cheat sheet for all 32 skills, single-skill install commands and Claude Code plugin commands.
+- Community files: CODE_OF_CONDUCT.md, SUPPORT.md, issue templates (bug report, skill idea, skill test result), pull-request template.
+- Demo video and GIF made with st-video-creator, showcase screenshots of generated Word/PDF/Excel/PowerPoint files, social preview image, plugin icon.
+- Release workflow: pushing a v* tag publishes a GitHub Release with notes from this changelog, one zip per skill and the full plugin zip.
+- Sample Excel model now shows real growth (10 → 18 clients).
 ### Fixed
+- build_xlsx.py: table header text stays visible in LibreOffice and Google Sheets (explicit header fill).
 - pdf_tools.py rotate/watermark/number work with pypdf 7 (pages are edited after cloning into the writer).
+- render_video.py: multi-word caption highlights (`*32 skills*`) now render without asterisks.
 
 ## [0.2.0] - 2026-12-07
 ### Added

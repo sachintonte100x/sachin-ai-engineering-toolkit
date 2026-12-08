@@ -1,0 +1,54 @@
+name: Release
+
+# Push a tag like v0.2.1 to publish a GitHub Release with notes from CHANGELOG.md
+# and downloadable zips of every skill (for claude.ai / Skills API upload) plus the whole plugin.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Install optional packages and ffmpeg
+        run: |
+          python -m pip install -r requirements.txt
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Validate and test
+        run: |
+          python tools/build.py --check
+          python tools/validate.py
+          python -m unittest discover -s tests
+      - name: Package skills and plugin
+        run: |
+          python tools/package_skills.py
+          (cd plugins && zip -qr ../dist/st-ai-toolkit-plugin-${GITHUB_REF_NAME}.zip st-ai-toolkit -x '*/__pycache__/*')
+          ls -la dist
+      - name: Release notes from CHANGELOG
+        run: |
+          python - <<'EOF'
+          import os, re
+          version = os.environ["GITHUB_REF_NAME"].lstrip("v")
+          text = open("CHANGELOG.md", encoding="utf-8").read()
+          m = re.search(rf"^## \[{re.escape(version)}\][^\n]*\n(.*?)(?=^## \[|\Z)", text, re.S | re.M)
+          notes = (m.group(1).strip() if m else "See CHANGELOG.md") + (
+              "\n\n## Install\n```\n/plugin marketplace add sachintonte100x/sachin-ai-engineering-toolkit\n"
+              "/plugin install st-ai-toolkit@sachin-ai-engineering-toolkit\n```\n"
+              "Already installed? `/plugin marketplace update sachin-ai-engineering-toolkit`\n\n"
+              "**Assets:** one `.zip` per skill (upload to claude.ai or the Skills API) and the complete plugin zip.")
+          open("release-notes.md", "w", encoding="utf-8").write(notes)
+          EOF
+      - name: Create GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/*.zip \
+            --title "Sachin AI Engineering Toolkit $GITHUB_REF_NAME" \
+            --notes-file release-notes.md --latest

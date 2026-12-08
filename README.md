@@ -7,7 +7,22 @@
 Built by **[Sachin Tonte](https://www.sachintonte.in/about)** · Technology & AI Innovation Enthusiast · Ganj Basoda, Madhya Pradesh, India · MIT licence
 
 [![Validate](https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/actions/workflows/validate.yml/badge.svg)](https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/actions/workflows/validate.yml)
-![Skills](https://img.shields.io/badge/skills-32-blue) ![Agents](https://img.shields.io/badge/agents-15-purple) ![License](https://img.shields.io/badge/license-MIT-green)
+![Skills](https://img.shields.io/badge/skills-32-blue) ![Agents](https://img.shields.io/badge/agents-15-purple) ![License](https://img.shields.io/badge/license-MIT-green) [![Release](https://img.shields.io/github/v/release/sachintonte100x/sachin-ai-engineering-toolkit)](https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/releases) [![Stars](https://img.shields.io/github/stars/sachintonte100x/sachin-ai-engineering-toolkit?style=social)](https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/stargazers)
+
+### See it in action
+
+![Demo: Sachin AI Engineering Toolkit](docs/assets/demo.gif)
+
+*This 24-second demo was made by the toolkit's own `st-video-creator` from a [storyboard](docs/assets/demo-storyboard.json). [Watch the full-quality MP4](docs/assets/demo.mp4).*
+
+| PowerPoint deck (`st-presentation-builder`) | PDF report (`st-pdf-report-builder`) |
+|---|---|
+| ![12-slide deck generated from a JSON outline](docs/assets/showcase-deck.jpg) | ![PDF report with cover, contents and chart](docs/assets/showcase-pdf-report.jpg) |
+| **Word document (`st-word-document-builder`)** | **Excel model (`st-excel-model-builder`)** |
+| ![Word report with cover, contents, table, chart and Hindi section](docs/assets/showcase-word.jpg) | ![Excel revenue model with formulas, data bars and chart; audit: 0 issues](docs/assets/showcase-excel.jpg) |
+
+All four were generated from the files in [examples/inputs](examples/inputs) — try them yourself.
+
 
 ---
 

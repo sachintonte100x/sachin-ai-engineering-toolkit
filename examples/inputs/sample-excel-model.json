@@ -42,7 +42,7 @@
         },
         {
           "ref": "B4",
-          "value": 0.08,
+          "value": 0.15,
           "format": "0.0%",
           "style": "input"
         },
@@ -74,7 +74,7 @@
         "rows": [
           [
             "Jan",
-            5,
+            10,
             "=Assumptions!$B$5",
             "=B{r}*C{r}",
             "=D{r}*(1+GST)"

@@ -1,0 +1,87 @@
+{
+  "title": "Sachin AI Engineering Toolkit",
+  "format": "16:9",
+  "fps": 30,
+  "theme": {
+    "background": [
+      "0B1026",
+      "1E3A8A"
+    ],
+    "accent": "FBBF24",
+    "font": "DejaVu Sans",
+    "heading_font": "DejaVu Sans"
+  },
+  "brand": {
+    "top": "Sachin AI Engineering Toolkit",
+    "footer": "Free & open source · MIT · github.com/sachintonte100x/sachin-ai-engineering-toolkit"
+  },
+  "caption_words": 7,
+  "scenes": [
+    {
+      "layout": "title",
+      "heading": "Turn Claude Code into a senior team",
+      "text": "32 skills · 15 agents · free",
+      "duration": 3.6,
+      "narration": "One toolkit. *32 skills.* 15 specialist agents."
+    },
+    {
+      "layout": "bullets",
+      "heading": "What it does",
+      "bullets": [
+        "Websites, 3D sites, SEO & AI search",
+        "Word · PDF · Excel · PowerPoint",
+        "Videos from just a title",
+        "Resumes, jobs & interviews"
+      ],
+      "duration": 4.6,
+      "narration": "From websites and SEO to *documents, videos* and careers"
+    },
+    {
+      "layout": "text",
+      "heading": "Pitch decks with native charts",
+      "duration": 3.2,
+      "background": {
+        "image": "showcase-deck.jpg",
+        "motion": "zoom_in",
+        "darken": 0.55
+      },
+      "narration": "Story-driven *PowerPoint* decks"
+    },
+    {
+      "layout": "text",
+      "heading": "Designed PDF reports",
+      "duration": 3.0,
+      "background": {
+        "image": "showcase-pdf-report.jpg",
+        "motion": "pan_right",
+        "darken": 0.55
+      },
+      "narration": "Reports with contents, *charts* and bookmarks"
+    },
+    {
+      "layout": "text",
+      "heading": "Excel models that audit themselves",
+      "duration": 3.2,
+      "background": {
+        "image": "showcase-excel.jpg",
+        "motion": "zoom_in",
+        "darken": 0.5
+      },
+      "narration": "Live formulas, checked for *errors*"
+    },
+    {
+      "layout": "stat",
+      "stat": "40",
+      "label": "automated tests on Windows & Linux",
+      "duration": 3.0,
+      "narration": "Tested on *every* change"
+    },
+    {
+      "layout": "end",
+      "heading": "Install in 2 commands",
+      "text": "/plugin install st-ai-toolkit",
+      "duration": 3.6,
+      "narration": "Free and open source. *Star it* on GitHub."
+    }
+  ]
+}

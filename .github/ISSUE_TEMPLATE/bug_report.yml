@@ -1,0 +1,50 @@
+name: Bug report
+description: Something in a skill, agent, script or the safety guard does not work as described
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the toolkit. Please **remove passwords, API keys and client data** from anything you paste.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - A skill (SKILL.md behaviour)
+        - A helper script
+        - An agent
+        - Safety guard / hook
+        - Installation / marketplace
+        - Documentation
+    validations:
+      required: true
+  - type: input
+    id: component
+    attributes:
+      label: Skill, script or agent name
+      placeholder: e.g. st-video-creator / render_video.py
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      placeholder: Steps, the prompt or command you used, the output or error message.
+    validations:
+      required: true
+  - type: input
+    id: install
+    attributes:
+      label: How did you install?
+      placeholder: Whole toolkit / single skill / copied folder / claude.ai upload
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: "Claude Code x.y.z, toolkit v0.2.1, Windows 11, Python 3.12, ffmpeg 7"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else (screenshots, files)?

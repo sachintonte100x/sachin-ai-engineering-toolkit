@@ -101,6 +101,27 @@ def resolve(path: str | None, base: str) -> str | None:
     return os.path.abspath(p)
 
 
+def parse_highlights(text: str) -> list[tuple[str, bool]]:
+    """Split narration into (word, highlighted) pairs. *one* or *several words* are highlighted;
+    the asterisks are removed and punctuation next to them is kept."""
+    out: list[tuple[str, bool]] = []
+    on = False
+    for raw in text.split():
+        word = raw
+        starts = word.startswith("*")
+        core = word.rstrip(".,!?;:।\"'")
+        ends = core.endswith("*") and (len(core) > 1 or not starts)
+        hi = on or starts
+        word = word.replace("*", "")
+        if word:
+            out.append((word, hi))
+        if starts and not ends:
+            on = True
+        if ends:
+            on = False
+    return out
+
+
 # ----------------------------------------------------------------- planning
 def plan_timeline(sb: dict, base: str) -> list[dict]:
     scenes = sb["scenes"]
@@ -215,20 +236,19 @@ def build_ass(sb: dict, scenes: list[dict], W: int, H: int, theme: dict) -> tupl
         # captions from narration
         narration = s.get("narration")
         if narration and sb.get("captions", True):
-            words = narration.split()
+            tokens = parse_highlights(narration)
             per = sb.get("caption_words", 4 if vertical else 7)
-            chunks = [words[i:i + per] for i in range(0, len(words), per)]
+            chunks = [tokens[i:i + per] for i in range(0, len(tokens), per)]
             if len(chunks) > 1 and len(chunks[-1]) == 1:  # no lonely one-word caption at the end
                 last = chunks.pop()
                 chunks[-1] += last
-            lengths = [sum(len(w) for w in c) + len(c) for c in chunks]
+            lengths = [sum(len(w) for w, _ in c) + len(c) for c in chunks]
             span = max(en - st - 0.2, 0.5)
             t = st + 0.1
             for c, ln in zip(chunks, lengths):
                 d = span * ln / sum(lengths)
-                plain = " ".join(w.strip("*") for w in c)
-                styled = " ".join((rf"{{\c{A}}}{ass_text(w.strip('*'))}{{\c{CT}}}" if w.startswith("*") and w.endswith("*") and len(w) > 2
-                                   else ass_text(w)) for w in c)
+                plain = " ".join(w for w, _ in c)
+                styled = " ".join((rf"{{\c{A}}}{ass_text(w)}{{\c{CT}}}" if hi else ass_text(w)) for w, hi in c)
                 add(t, t + d, "Caption", styled, r"{\fad(80,60)}")
                 captions.append((t, t + d, plain))
                 t += d

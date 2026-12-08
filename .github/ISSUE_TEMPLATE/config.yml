@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability (private)
+    url: https://github.com/sachintonte100x/sachin-ai-engineering-toolkit/security/advisories/new
+    about: Please report security problems privately, not in a public issue.
+  - name: Read the guide first
+    url: https://github.com/sachintonte100x/sachin-ai-engineering-toolkit#readme
+    about: Installation, slash commands, every skill explained, FAQ and troubleshooting.

@@ -1,7 +1,7 @@
 {
   "name": "st-ai-toolkit",
   "displayName": "Sachin AI Engineering Toolkit",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Reusable st- skills, specialist agents and safety hooks for research, engineering, WordPress/PHP, 3D websites, SEO/AEO/GEO, GA4/GTM, QA, security, AI apps, Word/PDF/Excel/PowerPoint deliverables, video creation, careers, content and documentation.",
   "author": {
     "name": "Sachin Tonte",

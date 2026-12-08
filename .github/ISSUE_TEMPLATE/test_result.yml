@@ -1,0 +1,41 @@
+name: Skill test result
+description: Report how a skill performed on its test scenarios or a real project (helps move skills to "tested" and "verified")
+title: "[Test] st-"
+labels: ["test-result"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: st-technical-seo-audit
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of test
+      options:
+        - Scenario from tests/skill-tests
+        - Real project
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Pass - all expected behaviour seen
+        - Partial - some items missing
+        - Fail
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Claude Code version and model
+  - type: textarea
+    id: notes
+    attributes:
+      label: What worked, what didn't (no client data, please)
+    validations:
+      required: true

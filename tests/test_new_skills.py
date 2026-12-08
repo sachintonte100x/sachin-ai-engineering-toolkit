@@ -237,6 +237,8 @@ class VideoTests(TmpCase):
         self.assertEqual(m.ass_color("FBBF24"), "&H0024BFFB")
         self.assertEqual(m.ass_text("a{b}\nc"), "a(b)\\Nc")
         self.assertEqual(m.srt_ts(61.5), "00:01:01,500")
+        self.assertEqual(m.parse_highlights("One *32 skills.* and *videos*, done"),
+                         [("One", False), ("32", True), ("skills.", True), ("and", False), ("videos,", True), ("done", False)])
 
     def test_recordings_matching(self):
         v = load("make_voiceover", "st-video-creator/scripts/make_voiceover.py")
