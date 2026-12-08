@@ -115,18 +115,17 @@ def cmd_burst(a):
 
 
 def cmd_rotate(a):
-    r = PdfReader(a.input); w = PdfWriter()
+    r = PdfReader(a.input); w = PdfWriter(clone_from=r)  # edit pages attached to the writer (pypdf 5-7)
     targets = set(parse_ranges(a.pages, len(r.pages))) if a.pages else set(range(len(r.pages)))
-    for i, p in enumerate(r.pages):
+    for i, p in enumerate(w.pages):
         if i in targets:
             p.rotate(a.degrees)
-        w.add_page(p)
     out = out_path(a, "rotated"); w.write(out); print(f"Wrote {out}"); return 0
 
 
 def cmd_watermark(a):
-    r = PdfReader(a.input); w = PdfWriter()
-    for p in r.pages:
+    r = PdfReader(a.input); w = PdfWriter(clone_from=r)
+    for p in w.pages:
         pw, ph = float(p.mediabox.width), float(p.mediabox.height)
 
         def draw(c, W, H):
@@ -135,13 +134,12 @@ def cmd_watermark(a):
             c.translate(W / 2, H / 2); c.rotate(45)
             c.drawCentredString(0, 0, a.text)
         p.merge_page(overlay_page(pw, ph, draw))
-        w.add_page(p)
     out = out_path(a, "watermarked"); w.write(out); print(f"Wrote {out}"); return 0
 
 
 def cmd_number(a):
-    r = PdfReader(a.input); w = PdfWriter(); total = len(r.pages)
-    for i, p in enumerate(r.pages):
+    r = PdfReader(a.input); w = PdfWriter(clone_from=r); total = len(r.pages)
+    for i, p in enumerate(w.pages):
         pw, ph = float(p.mediabox.width), float(p.mediabox.height)
         n = i + a.start
 
@@ -151,7 +149,6 @@ def cmd_number(a):
             c.drawCentredString(W / 2, 18, label)
         if i >= a.skip:
             p.merge_page(overlay_page(pw, ph, draw))
-        w.add_page(p)
     out = out_path(a, "numbered"); w.write(out); print(f"Wrote {out}"); return 0
 
 

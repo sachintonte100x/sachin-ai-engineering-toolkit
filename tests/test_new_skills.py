@@ -127,6 +127,9 @@ class PdfTests(TmpCase):
                     ["meta", out, "--title", "X"]):
             self.assertEqual(t.main(cmd + ["-o", self.path(cmd[0] + ".pdf")]), 0)
         self.assertEqual(PdfReader(self.path("meta.pdf")).metadata.title, "X")
+        self.assertEqual(PdfReader(self.path("rotate.pdf")).pages[0].rotation, 90)
+        self.assertIn("DRAFT", PdfReader(self.path("watermark.pdf")).pages[0].extract_text())
+        self.assertIn("Page 1 of", PdfReader(self.path("number.pdf")).pages[0].extract_text())
         self.assertEqual(t.parse_ranges("1-2,4-", 5), [0, 1, 3, 4])
         with self.assertRaises(SystemExit):
             t.parse_ranges("7", 5)
@@ -218,13 +221,16 @@ class VideoTests(TmpCase):
         with open(p, "w") as fh:
             json.dump(self.storyboard("9:16"), fh)
         self.assertEqual(m.main([p, "--dry-run"]), 0)
-        ass = open(self.path("sb.ass"), encoding="utf-8").read()
+        with open(self.path("sb.ass"), encoding="utf-8") as fh:
+            ass = fh.read()
         self.assertIn("PlayResX: 1080", ass)
         self.assertIn("Dialogue:", ass)
-        srt = open(self.path("sb.srt"), encoding="utf-8").read()
+        with open(self.path("sb.srt"), encoding="utf-8") as fh:
+            srt = fh.read()
         self.assertIn("This is a test video", srt.replace("\n", " "))
         self.assertEqual(srt.count("-->"), 2)  # 5 words -> one 5-word caption (no orphan) + "Most people"
-        self.assertIn("0:00 Hello world", open(self.path("sb.chapters.txt"), encoding="utf-8").read())
+        with open(self.path("sb.chapters.txt"), encoding="utf-8") as fh:
+            self.assertIn("0:00 Hello world", fh.read())
 
     def test_helpers(self):
         m = load("render_video2", "st-video-creator/scripts/render_video.py")

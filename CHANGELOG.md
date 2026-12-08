@@ -3,6 +3,8 @@
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
 ## [Unreleased]
+### Fixed
+- pdf_tools.py rotate/watermark/number work with pypdf 7 (pages are edited after cloning into the writer).
 
 ## [0.2.0] - 2026-12-07
 ### Added
